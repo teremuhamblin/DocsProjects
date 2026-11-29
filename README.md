@@ -13,7 +13,7 @@
 --- 
  
   [![Status](https://img.shields.io/badge/status-active-success.svg)]()
-  [![GitHub Issues](https://img.shields.io/github/issues/teremuhamblin/DicsPROJECTS.svg)](https://github.com/teremuhamblin/DocsPROJECTS/issues)
+  [![GitHub Issues](https://img.shields.io/github/issues/teremuhamblin/DocsPROJECTS.svg)](https://github.com/teremuhamblin/DocsPROJECTS/issues)
   [![GitHub Pull Requests](https://img.shields.io/github/issues-pr/teremuhamblin/DocsPROJECTS.svg)](https://github.com/teremuhamblin/DocsPROJECTS/pulls)
   [![License](https://img.shields.io/badge/license-CC0-blue.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 
