@@ -1,50 +1,50 @@
-# Changelog
-All notable changes to this project will be documented in this file.
+# Journal des modifications
+Toutes les modifications notables apportées à ce projet seront documentées dans ce fichier.
  
-The format is based on [Keep a Changelog](http://keepachangelog.com/)
-and this project adheres to [Semantic Versioning](http://semver.org/).
+Le format est basé sur [Keep a Changelog](http://keepachangelog.com/)
+et ce projet adhère au [Versionnage sémantique](http://semver.org/).
  
-## [Unreleased] - yyyy-mm-dd
+## [Non publié] - aaaa-mm-jj
  
-Here we write upgrading notes for brands. It's a team effort to make them as
-straightforward as possible.
+Nous rédigeons ici les notes de mise à niveau pour les marques. C'est un travail d'équipe pour les rendre aussi
+simples que possible.
  
-### Added
+### Ajouté
 - [PROJECTNAME-XXXX](http://tickets.projectname.com/browse/PROJECTNAME-XXXX)
-  MINOR Ticket title goes here.
+  MINOR Le titre du ticket se place ici.
 - [PROJECTNAME-YYYY](http://tickets.projectname.com/browse/PROJECTNAME-YYYY)
-  PATCH Ticket title goes here.
+  PATCH Le titre du ticket se place ici.
  
-### Changed
+### Modifié
  
-### Fixed
+### Corrigé
  
 ## [1.2.4] - 2017-03-15
   
-Here we would have the update steps for 1.2.4 for people to follow.
+Ici figureraient les étapes de mise à jour vers la version 1.2.4 à suivre.
  
-### Added
+### Ajouté
  
-### Changed
+### Modifié
   
 - [PROJECTNAME-ZZZZ](http://tickets.projectname.com/browse/PROJECTNAME-ZZZZ)
-  PATCH Drupal.org is now used for composer.
+  PATCH Drupal.org est désormais utilisé pour composer.
  
-### Fixed
+### Corrigé
  
 - [PROJECTNAME-TTTT](http://tickets.projectname.com/browse/PROJECTNAME-TTTT)
-  PATCH Add logic to runsheet teaser delete to delete corresponding
-  schedule cards.
+  PATCH Ajout d'une logique à la suppression de l'aperçu de feuille de route (runsheet teaser) pour supprimer les
+  cartes de planning correspondantes.
  
 ## [1.2.3] - 2017-03-14
  
-### Added
+### Ajouté
    
-### Changed
+### Modifié
  
-### Fixed
+### Corrigé
  
 - [PROJECTNAME-UUUU](http://tickets.projectname.com/browse/PROJECTNAME-UUUU)
-  MINOR Fix module foo tests
+  MINOR Correction des tests du module foo
 - [PROJECTNAME-RRRR](http://tickets.projectname.com/browse/PROJECTNAME-RRRR)
-  MAJOR Module foo's timeline uses the browser timezone for date resolution 
+  MAJOR La chronologie du module foo utilise le fuseau horaire du navigateur pour la résolution des dates
