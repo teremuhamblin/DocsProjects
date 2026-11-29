@@ -1,9 +1,9 @@
 <p align="center">
   <a href="" rel="noopener">
- <img width=200px height=200px src="https://i.imgur.com/FxL5qM0.jpg" alt="Bot logo"></a>
+ <img width=200px height=200px src="https://i.imgur.com/FxL5qM0.jpg" alt="Logo du bot"></a>
 </p>
 
-<h3 align="center">Bot Name</h3>
+<h3 align="center">Nom du bot</h3>
 
 <div align="center">
 
@@ -17,116 +17,99 @@
 
 ---
 
-<p align="center"> 🤖 Few lines describing what your bot does.
+<p align="center"> 🤖 Quelques lignes décrivant ce que fait votre bot.
     <br> 
 </p>
 
-## 📝 Table of Contents
-+ [About](#about)
-+ [Demo / Working](#demo)
-+ [How it works](#working)
-+ [Usage](#usage)
-+ [Getting Started](#getting_started)
-+ [Deploying your own bot](#deployment)
-+ [Built Using](#built_using)
+## 📝 Table des matières
++ [À propos](#about)
++ [Démo / Fonctionnement](#demo)
++ [Comment ça marche](#working)
++ [Utilisation](#usage)
++ [Pour commencer](#getting_started)
++ [Déployer votre propre bot](#deployment)
++ [Technologies utilisées](#built_using)
 + [TODO](../TODO.md)
-+ [Contributing](../CONTRIBUTING.md)
-+ [Authors](#authors)
-+ [Acknowledgments](#acknowledgement)
++ [Contribuer](../CONTRIBUTING.md)
++ [Auteurs](#authors)
++ [Remerciements](#acknowledgement)
 
-## 🧐 About <a name = "about"></a>
-Write about 1-2 paragraphs describing the purpose of your bot.
+## 🧐 À propos <a name = "about"></a>
+Rédigez un ou deux paragraphes décrivant l'objectif de votre bot.
 
-## 🎥 Demo / Working <a name = "demo"></a>
-![Working](https://media.giphy.com/media/20NLMBm0BkUOwNljwv/giphy.gif)
+## 🎥 Démo / Fonctionnement <a name = "demo"></a>
+![Fonctionnement](https://media.giphy.com/media/20NLMBm0BkUOwNljwv/giphy.gif)
 
-## 💭 How it works <a name = "working"></a>
+## 💭 Comment ça marche <a name = "working"></a>
 
-The bot first extracts the word from the comment and then fetches word definitions, part of speech, example and source from the Oxford Dictionary API.
+Le bot extrait d'abord le mot du commentaire, puis récupère les définitions, la nature grammaticale, un exemple et la source depuis l'API de l'Oxford Dictionary.
 
-If the word does not exist in the Oxford Dictionary, the Oxford API then returns a 404 response upon which the bot then tries to fetch results form the Urban Dictionary API.
+Si le mot n'existe pas dans l'Oxford Dictionary, l'API Oxford renvoie une réponse 404, et le bot tente alors de récupérer des résultats depuis l'API d'Urban Dictionary.
 
-The bot uses the Pushshift API to fetch comments, PRAW module to reply to comments and Heroku as a server.
+Le bot utilise l'API Pushshift pour récupérer les commentaires, le module PRAW pour y répondre, et Heroku comme serveur.
 
-The entire bot is written in Python 3.6
+Le bot est entièrement écrit en Python 3.6.
 
-## 🎈 Usage <a name = "usage"></a>
+## 🎈 Utilisation <a name = "usage"></a>
+Pour utiliser le bot, saisissez : **!dict mot**
+- La première partie, c'est-à-dire « !dict », **n'est pas** sensible à la casse.
 
-To use the bot, type:
-```
-!dict word
-```
-The first part, i.e. "!dict" **is not** case sensitive.
+- Le bot vous répondra alors par un commentaire contenant la définition du mot selon l'Oxford Dictionary (ou l'Urban Dictionary si le mot n'existe pas dans l'Oxford Dictionary).
 
-The bot will then give you the Oxford Dictionary (or Urban Dictionary; if the word does not exist in the Oxford Dictionary) definition of the word as a comment reply.
-
-### Example:
+### Exemple :
 
 > !dict what is love
 
-**Definition:**
+**Définition :**
 
 Baby, dont hurt me~
 Dont hurt me~ no more.
 
-**Example:**
+**Exemple :**
 
 Dude1: Bruh, what is love?
 Dude2: Baby, dont hurt me, dont hurt me- no more!
 Dude1: dafuq?
 
-**Source:** https://www.urbandictionary.com/define.php?term=what%20is%20love
+**Source :** https://www.urbandictionary.com/define.php?term=what%20is%20love
 
 ---
 
-<sup>Beep boop. I am a bot. If there are any issues, contact my [Master](https://www.reddit.com/message/compose/?to=PositivePlayer1&subject=/u/Wordbook_Bot)</sup>
+<sup>Bip boup. Je suis un bot. En cas de problème, contactez mon [Maître](https://www.reddit.com/message/compose/?to=PositivePlayer1&subject=/u/Wordbook_Bot)</sup>
 
-<sup>Want to make a similar reddit bot? Check out: [GitHub](https://github.com/kylelobo/Reddit-Bot)</sup>
+<sup>Envie de créer un bot Reddit similaire ? Consultez : [GitHub](https://github.com/teremuhamblin/Reddit-Bot)</sup>
 
-## 🏁 Getting Started <a name = "getting_started"></a>
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See [deployment](#deployment) for notes on how to deploy the project on a live system.
+## 🏁 Pour commencer <a name = "getting_started"></a>
+Ces instructions vous permettront d'obtenir une copie du projet en état de fonctionnement sur votre machine locale, à des fins de développement et de test. Consultez la section [déploiement](#deployment) pour savoir comment déployer le projet sur un système en production.
 
-### Prerequisites
+### Prérequis
+Les éléments dont vous avez besoin pour installer le logiciel et comment les installer.
 
-What things you need to install the software and how to install them.
+## Donner des exemples
+### Installation
+1. Une série d'exemples étape par étape qui vous indiquent comment mettre en place un environnement de développement.
+2. Décrivez ce que fera l'étape
 
-```
-Give examples
-```
+### Donner l'exemple
+> ET RECOMMENCER
 
-### Installing
+### Jusqu'à la fin 
+- Terminez par un exemple d'extraction de données du système ou d'utilisation pour une petite démonstration.
 
-A step by step series of examples that tell you how to get a development env running.
+### 🚀 Déployer votre propre bot <a name = "deployment"></a>
+- Pour voir un exemple de projet expliquant comment déployer votre bot, consultez ma propre configuration :
++ **Heroku** : https://github.com/teremuhamblin/Reddit-Bot#deploying_the_bot
 
-Say what the step will be
+## ⛏️ Technologies utilisées <a name = "built_using"></a>
++ [PRAW](https://praw.readthedocs.io/en/latest/) - Wrapper Python pour l'API Reddit
++ [Heroku](https://www.heroku.com/) - Plateforme d'hébergement SaaS
 
-```
-Give the example
-```
+## ✍️ Auteurs <a name = "authors"></a>
++ [@teremuhamblin](https://github.com/teremuhamblin) - Idée et travail initial
 
-And repeat
+Consultez également la liste des [contributeurs](https://github.com/teremuhamblin/DocsPROJECTS/contributors) qui ont participé à ce projet.
 
-```
-until finished
-```
-
-End with an example of getting some data out of the system or using it for a little demo.
-
-## 🚀 Deploying your own bot <a name = "deployment"></a>
-To see an example project on how to deploy your bot, please see my own configuration:
-
-+ **Heroku**: https://github.com/kylelobo/Reddit-Bot#deploying_the_bot
-
-## ⛏️ Built Using <a name = "built_using"></a>
-+ [PRAW](https://praw.readthedocs.io/en/latest/) - Python Reddit API Wrapper
-+ [Heroku](https://www.heroku.com/) - SaaS hosting platform
-
-## ✍️ Authors <a name = "authors"></a>
-+ [@kylelobo](https://github.com/kylelobo) - Idea & Initial work
-
-See also the list of [contributors](https://github.com/kylelobo/The-Documentation-Compendium/contributors) who participated in this project.
-
-## 🎉 Acknowledgements <a name = "acknowledgement"></a>
-+ Hat tip to anyone whose code was used
+## 🎉 Remerciements <a name = "acknowledgement"></a>
++ Un grand merci à toute personne dont le code a été utilisé
 + Inspiration
-+ References
++ Références
