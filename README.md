@@ -65,6 +65,7 @@
 
 ## Bonnes pratiques<a name = "best_practices"></a>
 > **Choses à retenir :**
+```markdown
 - Adoptez un ton léger et amical. Considérez le lecteur comme quelqu'un qui n'a pas beaucoup de connaissances sur le sujet mais qui s'y intéresse vivement.
    - Restez concis.
    - Utilisez fréquemment des titres. Cela aère la lecture et permet souvent de créer des liens vers des informations spécifiques.
@@ -86,11 +87,11 @@
 - N'alourdissez pas les explications avec des exemples trop détaillés.
 
 - N'utilisez pas de termes offensants envers un groupe quelconque. Il n'y aura jamais de bonne raison de le faire.
+```
 
 ---
 
 ## Modèles <a name = "templates"></a>
-```markdown
 - [README](README.md)
 - [Pull Request](.github/PULL_REQUEST_TEMPLATE.md)
 - [Issues](.github/ISSUE_TEMPLATE/issue.md)
@@ -100,12 +101,11 @@
 - [Structure de la base de code](docs//CODEBASE_STRUCTURE.md)
 - [Journal des modifications](CHANGELOG.md)
 - [TODO (À faire)](docs/TODO.md)
-```
 
 ---
 
 ## L'art de la rédaction technique <a name = "art"></a>
-> Lectures complémentaires sur la rédaction technique depuis [www.writethedocs.org](https://www.writethedocs.org)
+- Lectures complémentaires sur la rédaction technique depuis [www.writethedocs.org](https://www.writethedocs.org)
 
 - [Rédacteurs techniques débutants](https://www.writethedocs.org/guide/#new-to-caring-about-documentation)
 - [Rédacteurs techniques expérimentés](https://www.writethedocs.org/guide/#experienced-documentarian)
