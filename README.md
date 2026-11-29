@@ -18,122 +18,121 @@
 
 ---
 
-<p align = "center">💡 Various templates & tips on writing high-quality documentation that people want to read.</p>
+<p align = "center">💡 Divers modèles et conseils pour rédiger une documentation de haute qualité que les gens ont envie de lire.</p>
 
 
-## Table of Contents
+## Table des matières
 
-- [Why must you document your project](#why_document)
-- [Best Practices](#best_practices)
-- [Templates](#templates)
-- [The Art of Technical Writing](#art)
-  - [Novice Technical Writers](https://www.writethedocs.org/guide/#new-to-caring-about-documentation)
-  - [Experienced Technical Writers](https://www.writethedocs.org/guide/#experienced-documentarian)
-  - [API Documentation](https://www.writethedocs.org/guide/#api-documentation)
-  - [Adding badges](https://github.com/badges/shields/blob/master/README.md#examples)
-  - [Tools](https://www.writethedocs.org/guide/#tools-of-the-trade)
-- [Technical Writer Programs](#programs)
-- [Awesome Technical Writing Sources](#sources)
-- [Get Feedback](#feedback)
-- [Acknowledgements](#acknowledgements)
-
-
-## Why must you document your project? <a name = "why_document"></a>
-
-- It doesn’t matter how good your software is, because if the documentation is not good enough, people will not use it.
-Even if for some reason they have to use it, without good documentation, they won’t use it effectively or the way you’d like them to
-- THE MAJORITY OF PEOPLE GLANCE AND LEAVE. Make it pretty so that it's easier for them to star before they leave. The more stars you have, the likelier it is that serious developers will use your repo
-- You will be using your code in 6 months. Code that you wrote 6 months ago is often indistinguishable from code that someone else has written
-- You want people to use your code because you think that others might find it useful. However, people need to understand why your code might be useful for them, before they decide to use it
-- You want people to help out. If you don’t have documentation, you will miss out on a whole class of contributors
-- You want to be a better writer
+- [Pourquoi devez-vous documenter votre projet](#why_document)
+- [Bonnes pratiques](#best_practices)
+- [Modèles](#templates)
+- [L'art de la rédaction technique](#art)
+  - [Rédacteurs techniques débutants](https://www.writethedocs.org/guide/#new-to-caring-about-documentation)
+  - [Rédacteurs techniques expérimentés](https://www.writethedocs.org/guide/#experienced-documentarian)
+  - [Documentation d'API](https://www.writethedocs.org/guide/#api-documentation)
+  - [Ajouter des badges](https://github.com/badges/shields/blob/master/README.md#examples)
+  - [Outils](https://www.writethedocs.org/guide/#tools-of-the-trade)
+- [Programmes de rédaction technique](#programs)
+- [Excellentes sources sur la rédaction technique](#sources)
+- [Obtenir des retours](#feedback)
+- [Remerciements](#acknowledgements)
 
 
-## Best Practices<a name = "best_practices"></a>
+## Pourquoi devez-vous documenter votre projet ? <a name = "why_document"></a>
 
-**Things to remember:**
-
-- Keep a lighthearted friendly tone. Treat the reader as someone who doesn't have a lot of knowledge about the topic but is very interested
-- Keep things brief
-- Use headings frequently. This breaks things up when reading and often it is good for linking to specific information
-- Link to other places in the documentation often but only for additional information. Readers should not have to navigate through several pages to find information regarding one specific thing. Just inline the immediately relevant information and link off if they want to know more
-- Use as many code snippets, CLI, etc. examples as possible. Show the reader what you mean
-- Gently introduce a guide before diving into technical details. This gives context and readers are more likely to stay engaged longer
-- It is always good to describe the functionality of the various files in your project
-- Always use gender-neutral pronouns. A gender-neutral pronoun is a pronoun which does not associate a gender with the individual who is being discussed. For eg. - using 'they' instead of 'he/she'
-
-**Things you should avoid:**
-
-- Don't assume prior knowledge about the topic. If you want to appeal to a large audience, then you are going to have people with very diverse backgrounds
-- Don't use idioms. Write using more formal terms that are well defined. This makes it easier for non-native English speakers and for translations to be written
-- Don't clutter explanations with overly detailed examples
-- Don't use terms that are offensive to any group. There will never be a good reason to
+- Peu importe la qualité de votre logiciel : si la documentation n'est pas assez bonne, les gens ne l'utiliseront pas. Et même si, pour une raison quelconque, ils sont obligés de l'utiliser, sans une bonne documentation, ils ne l'utiliseront pas de manière efficace ni de la façon dont vous le souhaiteriez.
+- LA MAJORITÉ DES PERSONNES JETTENT UN COUP D'ŒIL PUIS PARTENT. Rendez votre projet attrayant pour qu'il leur soit plus facile de le mettre en favori (star) avant de partir. Plus vous avez d'étoiles, plus il est probable que des développeurs sérieux utilisent votre dépôt.
+- Vous réutiliserez votre code dans 6 mois. Le code que vous avez écrit il y a 6 mois est souvent indiscernable d'un code écrit par quelqu'un d'autre.
+- Vous voulez que les gens utilisent votre code car vous pensez qu'il pourrait leur être utile. Cependant, les gens doivent comprendre pourquoi votre code pourrait leur être utile avant de décider de l'utiliser.
+- Vous voulez que les gens contribuent. Si vous n'avez pas de documentation, vous passerez à côté de toute une catégorie de contributeurs.
+- Vous voulez devenir un meilleur rédacteur.
 
 
-## Templates <a name = "templates"></a>
+## Bonnes pratiques<a name = "best_practices"></a>
 
-- [README](/en/README_TEMPLATES)
-- [Pull Request](/en/PULL_REQUEST_TEMPLATE.md)
-- [Issues](/en/ISSUE_TEMPLATES)
-- [Contributing](/en/CONTRIBUTING.md)
-- [Code of Conduct](/en/CODE_OF_CONDUCT.md)
-- [Coding Guidelines](/en/CODING_GUIDELINES.md)
-- [Codebase Structure](/en/CODEBASE_STRUCTURE.md)
-- [Changelog](/en/CHANGELOG.md)
-- [TODO](/en/TODO.md)
+**Choses à retenir :**
 
+- Adoptez un ton léger et amical. Considérez le lecteur comme quelqu'un qui n'a pas beaucoup de connaissances sur le sujet mais qui s'y intéresse vivement.
+- Restez concis.
+- Utilisez fréquemment des titres. Cela aère la lecture et permet souvent de créer des liens vers des informations spécifiques.
+- Faites souvent des liens vers d'autres endroits de la documentation, mais uniquement pour des informations complémentaires. Les lecteurs ne devraient pas avoir à naviguer entre plusieurs pages pour trouver une information précise. Intégrez directement l'information essentielle et ajoutez un lien s'ils veulent en savoir plus.
+- Utilisez autant que possible des extraits de code, des exemples de ligne de commande (CLI), etc. Montrez au lecteur ce que vous voulez dire.
+- Introduisez doucement un guide avant d'entrer dans les détails techniques. Cela donne du contexte et les lecteurs sont plus susceptibles de rester attentifs plus longtemps.
+- Il est toujours utile de décrire la fonctionnalité des différents fichiers de votre projet.
+- Utilisez toujours des pronoms épicènes (neutres en genre). Un pronom épicène est un pronom qui n'associe pas de genre à la personne dont on parle. Par exemple, en français, utiliser des formulations comme « la personne » ou « il ou elle » plutôt qu'un seul genre.
 
-## The Art of Technical Writing <a name = "art"></a>
+**Choses à éviter :**
 
-Further reading on technical writing topics from [www.writethedocs.org](https://www.writethedocs.org)
-
-- [Novice Technical Writers](https://www.writethedocs.org/guide/#new-to-caring-about-documentation)
-- [Experienced Technical Writers](https://www.writethedocs.org/guide/#experienced-documentarian)
-- [API Documentation](https://www.writethedocs.org/guide/#api-documentation)
-- [Adding badges](https://github.com/badges/shields/blob/master/README.md#examples)
-- [Tools](https://www.writethedocs.org/guide/#tools-of-the-trade)
+- Ne partez pas du principe que le lecteur connaît déjà le sujet. Si vous voulez toucher un large public, vous aurez des personnes aux profils très divers.
+- N'utilisez pas d'expressions idiomatiques. Écrivez avec des termes plus formels et bien définis. Cela facilite la lecture pour les personnes non francophones et la traduction du contenu.
+- N'alourdissez pas les explications avec des exemples trop détaillés.
+- N'utilisez pas de termes offensants envers un groupe quelconque. Il n'y aura jamais de bonne raison de le faire.
 
 
-## Technical Writing Programs <a name = "programs"></a>
+## Modèles <a name = "templates"></a>
+
+- [README](/fr/README_TEMPLATES)
+- [Pull Request](/fr/PULL_REQUEST_TEMPLATE.md)
+- [Issues](/fr/ISSUE_TEMPLATES)
+- [Contribuer](/fr/CONTRIBUTING.md)
+- [Code de conduite](/fr/CODE_OF_CONDUCT.md)
+- [Directives de codage](/fr/CODING_GUIDELINES.md)
+- [Structure de la base de code](/fr/CODEBASE_STRUCTURE.md)
+- [Journal des modifications](/fr/CHANGELOG.md)
+- [TODO (À faire)](/fr/TODO.md)
+
+
+## L'art de la rédaction technique <a name = "art"></a>
+
+Lectures complémentaires sur la rédaction technique depuis [www.writethedocs.org](https://www.writethedocs.org)
+
+- [Rédacteurs techniques débutants](https://www.writethedocs.org/guide/#new-to-caring-about-documentation)
+- [Rédacteurs techniques expérimentés](https://www.writethedocs.org/guide/#experienced-documentarian)
+- [Documentation d'API](https://www.writethedocs.org/guide/#api-documentation)
+- [Ajouter des badges](https://github.com/badges/shields/blob/master/README.md#examples)
+- [Outils](https://www.writethedocs.org/guide/#tools-of-the-trade)
+
+
+## Programmes de rédaction technique <a name = "programs"></a>
 
 1. [Google Season of Docs](https://developers.google.com/season-of-docs/)
-2. [A List of Open Source Projects with Volunteer Documentation Opportunities](https://www.reddit.com/r/technicalwriting/comments/800a9a/a_list_of_open_source_projects_with_volunteer/)
+2. [Une liste de projets open source offrant des opportunités de documentation bénévole](https://www.reddit.com/r/technicalwriting/comments/800a9a/a_list_of_open_source_projects_with_volunteer/)
 
 
-## Awesome Technical Writing Sources <a name = "sources"></a>
+## Excellentes sources sur la rédaction technique <a name = "sources"></a>
 
 1. [r/technicalwriting](https://www.reddit.com/r/technicalwriting/)
-2. [My Tech Writing Process](https://amrutaranade.com/2018/03/07/my-writing-process/) - Amruta Ranade
-3. [Developer to Technical Writer](https://www.reddit.com/r/technicalwriting/comments/a1x6c8/) - r/technicalwriting
+2. [Mon processus de rédaction technique](https://amrutaranade.com/2018/03/07/my-writing-process/) - Amruta Ranade
+3. [De développeur à rédacteur technique](https://www.reddit.com/r/technicalwriting/comments/a1x6c8/) - r/technicalwriting
 4. [awesome-github-templates](https://github.com/devspace/awesome-github-templates) - devspace
 5. [makeareadme](https://www.makeareadme.com/) - dguo
-6. [What nobody tells you about documentation](https://www.divio.com/blog/documentation/) - Daniele Procida
-7. [3 Essential Components of Great Documentation](https://dev.to/eli/3-essential-components-of-great-documentation-2cih) - Eli B
-8. [Inspiring techies to become great writers](http://cameronshorter.blogspot.com/2019/02/inspiring-techies-to-become-great.html) - Cameron Shorter
-9. [Technical Documentation Writing Principles](http://cameronshorter.blogspot.com/2018/06/technical-documentation-writing.html) - Cameron Shorter
-10. [Building Our Documentation Site on platformOS — Part 2: Content Production and Layouts](https://www.platformos.com/blog/post/blog/building-our-documentation-site-on-platformos-part-2-content-production-and-layouts) - Diana Lakato
-11. [Google Developer Documentation Style Guide](https://developers.google.com/style/) - Google
-12. [README Maturity Model](https://github.com/LappleApple/feedmereadmes/blob/master/README-maturity-model.md) - LappleApple
-13. [Markdown Style Guide](http://www.cirosantilli.com/markdown-style-guide/) - Ciro Santilli
+6. [Ce que personne ne vous dit sur la documentation](https://www.divio.com/blog/documentation/) - Daniele Procida
+7. [3 composantes essentielles d'une grande documentation](https://dev.to/eli/3-essential-components-of-great-documentation-2cih) - Eli B
+8. [Inspirer les techniciens à devenir d'excellents rédacteurs](http://cameronshorter.blogspot.com/2019/02/inspiring-techies-to-become-great.html) - Cameron Shorter
+9. [Principes de rédaction de la documentation technique](http://cameronshorter.blogspot.com/2018/06/technical-documentation-writing.html) - Cameron Shorter
+10. [Construire notre site de documentation sur platformOS — Partie 2 : Production de contenu et mises en page](https://www.platformos.com/blog/post/blog/building-our-documentation-site-on-platformos-part-2-content-production-and-layouts) - Diana Lakato
+11. [Guide de style de la documentation développeur de Google](https://developers.google.com/style/) - Google
+12. [Modèle de maturité des README](https://github.com/LappleApple/feedmereadmes/blob/master/README-maturity-model.md) - LappleApple
+13. [Guide de style Markdown](http://www.cirosantilli.com/markdown-style-guide/) - Ciro Santilli
 
 
-## Get Feedback <a name = "feedback"></a>
+## Obtenir des retours <a name = "feedback"></a>
 
-- [feedmereadmes](https://github.com/LappleApple/feedmereadmes) - Free README editing + feedback to make your open-source projects grow. See the README maturity model to help you keep going
-- [maintainer.io](https://maintainer.io/) - Free README standardization and feedback if you click on 'Book an audit'
+- [feedmereadmes](https://github.com/LappleApple/feedmereadmes) - Édition et retours gratuits sur vos README pour faire grandir vos projets open source. Consultez le modèle de maturité des README pour vous aider à avancer.
+- [maintainer.io](https://maintainer.io/) - Standardisation et retours gratuits sur votre README si vous cliquez sur « Book an audit ».
 
 
-## Acknowledgements <a name = "acknowledgements"></a>
+## Remerciements <a name = "acknowledgements"></a>
 
-1. [Documenting your projects on GitHub](https://guides.github.com/features/wikis/) - GitHub Guides
+1. [Documenter vos projets sur GitHub](https://guides.github.com/features/wikis/) - GitHub Guides
 2. [documentation-handbook](https://github.com/jamiebuilds/documentation-handbook) - jamiebuilds
-3. [Documentation Guide](https://www.writethedocs.org/guide/) - Write the Docs
+3. [Guide de la documentation](https://www.writethedocs.org/guide/) - Write the Docs
 
 
 ## P.S. <a name = "ps"></a>
 
-- This repo is under active development. If you have any improvements / suggestions please file an [issue](https://github.com/race2infinity/The-Documentation-Compendium/issues/new/choose) or send in a [Pull Request](/en/CONTRIBUTING.md)
-- The [issues](https://github.com/race2infinity/The-Documentation-Compendium/issues) page is a good place to visit if you want to pick up some task. It has a list of things that are to be implemented in the near future
+- Ce dépôt est en développement actif. Si vous avez des améliorations ou des suggestions, veuillez ouvrir une [issue](https://github.com/race2infinity/The-Documentation-Compendium/issues/new/choose) ou soumettre une [Pull Request](/fr/CONTRIBUTING.md).
+- La page des [issues](https://github.com/race2infinity/The-Documentation-Compendium/issues) est un bon endroit à visiter si vous souhaitez prendre en charge une tâche. Elle contient une liste des fonctionnalités à implémenter prochainement.
 
 
 <p xmlns:dct="http://purl.org/dc/terms/" xmlns:vcard="http://www.w3.org/2001/vcard-rdf/3.0#">
@@ -142,10 +141,10 @@ Further reading on technical writing topics from [www.writethedocs.org](https://
     <img src="http://i.creativecommons.org/p/zero/1.0/88x31.png" style="border-style: none;" alt="CC0" />
   </a>
   <br />
-  To the extent possible under law,
+  Dans la mesure permise par la loi,
   <a rel="dct:publisher"
      href="https://github.com/race2infinity/">
     <span property="dct:title">Kyle Lobo</span></a>
-  has waived all copyright and related or neighboring rights to
+  a renoncé à tous les droits d'auteur et droits voisins ou connexes relatifs à
   <span property="dct:title">The Documentation Compendium</span>.
 </p>
