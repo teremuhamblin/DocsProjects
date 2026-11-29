@@ -1,6 +1,6 @@
 ### Ce dossier **contient divers modèles de README** que l'on peut utiliser selon le type de projet.
 
-1. [Minimal.md](DocsPROJECTS/templates/Minimal.md)
+1. [Minimal.md](./Minimal.md)
 - Mettez en place rapidement un README très basique et minimal pour votre projet.
 
 2. [Standard.md](DocsPROJECTS/templates/Standard.md)
