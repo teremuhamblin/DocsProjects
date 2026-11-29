@@ -10,11 +10,11 @@
 
    [![Tweet](https://img.shields.io/twitter/url/https/shields.io.svg?style=social)](https://twitter.com/intent/tweet?text=%F0%9F%93%A2%20Various%20README%20templates%20and%20tips%20on%20writing%20high-quality%20documentation%20that%20people%20want%20to%20read.&url=https://github.com/race2infinity/The-Documentation-Compendium)
 
-   [![Partager sur X](https://img.shields.io/badge/Partager-X-000000?logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=%F0%9F%93%A2%20Mod%C3%A8les%20README%20et%20conseils%20pour%20une%20documentation%20de%20qualit%C3%A9&url=https%3A%2F%2Fgithub.com%2Fteremuhamblin%2FDocsPROJECTS)
+   [![Partager sur X](https://img.shields.io/badge/Partager-X-FF4500?logo=x&logoColor=white)](https://twitter.com/intent/tweet?text=%F0%9F%93%A2%20Mod%C3%A8les%20README%20et%20conseils%20pour%20une%20documentation%20de%20qualit%C3%A9&url=https%3A%2F%2Fgithub.com%2Fteremuhamblin%2FDocsPROJECTS)
 
-   [![Partager sur Facebook](https://img.shields.io/badge/Partager-Facebook-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2Fteremuhamblin%2FDocsPROJECTS)
+   [![Partager sur Facebook](https://img.shields.io/badge/Partager-Facebook-FF4500?logo=facebook&logoColor=white)](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2Fteremuhamblin%2FDocsPROJECTS)
 
-   [![Partager sur LinkedIn](https://img.shields.io/badge/Partager-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fgithub.com%2Fteremuhamblin%2FDocsPROJECTS)
+   [![Partager sur LinkedIn](https://img.shields.io/badge/Partager-LinkedIn-FF4500?logo=linkedin&logoColor=white)](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fgithub.com%2Fteremuhamblin%2FDocsPROJECTS)
 
    [![Partager sur Reddit](https://img.shields.io/badge/Partager-Reddit-FF4500?logo=reddit&logoColor=white)](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fteremuhamblin%2FDocsPROJECTS)
 
