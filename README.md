@@ -87,13 +87,13 @@
 ## Modèles <a name = "templates"></a>
 - [README](README.md)
 - [Pull Request](.github/PULL_REQUEST_TEMPLATE.md)
-- [Issues](.github/ISSUE_TEMPLATES.md)
+- [Issues](.github/ISSUE_TEMPLATE/issue.md)
 - [Contribuer](.github/CONTRIBUTING.md)
 - [Code de conduite](.github/CODE_OF_CONDUCT.md)
 - [Directives de codage](docs/CODING_GUIDELINES.md)
 - [Structure de la base de code](docs//CODEBASE_STRUCTURE.md)
 - [Journal des modifications](CHANGELOG.md)
-- [TODO (À faire)](TODO.md)
+- [TODO (À faire)](docs/TODO.md)
 
 ---
 
