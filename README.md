@@ -1,8 +1,10 @@
 <p align="center">
- <img src="https://i.imgur.com/rSyq3MW.png" alt="The Documentation Compendium"></a>
+ <img src="https://i.imgur.com/rSyq3MW.png" alt="Le Recueil de Documentation"></a>
 </p>
 
-<h3 align="center">The Documentation Compendium</h3>
+<h3 align="center">Le Recueil de Documentation</h3>
+
+---
 
 <div align="center">
 
@@ -20,6 +22,7 @@
 
 <p align = "center">💡 Divers modèles et conseils pour rédiger une documentation de haute qualité que les gens ont envie de lire.</p>
 
+---
 
 ## Table des matières
 
@@ -37,54 +40,65 @@
 - [Obtenir des retours](#feedback)
 - [Remerciements](#acknowledgements)
 
+---
 
 ## Pourquoi devez-vous documenter votre projet ? <a name = "why_document"></a>
+- Peu importe la qualité de votre logiciel :
+   - Si la documentation n'est pas assez bonne, les gens ne l'utiliseront pas.
+   - Et même si, pour une raison quelconque, ils sont obligés de l'utiliser, sans une bonne documentation, ils ne l'utiliseront pas de manière efficace ni de la façon dont vous le souhaiteriez.
 
-- Peu importe la qualité de votre logiciel : si la documentation n'est pas assez bonne, les gens ne l'utiliseront pas. Et même si, pour une raison quelconque, ils sont obligés de l'utiliser, sans une bonne documentation, ils ne l'utiliseront pas de manière efficace ni de la façon dont vous le souhaiteriez.
-- LA MAJORITÉ DES PERSONNES JETTENT UN COUP D'ŒIL PUIS PARTENT. Rendez votre projet attrayant pour qu'il leur soit plus facile de le mettre en favori (star) avant de partir. Plus vous avez d'étoiles, plus il est probable que des développeurs sérieux utilisent votre dépôt.
+> **LA MAJORITÉ DES PERSONNES JETTENT UN COUP D'ŒIL PUIS PARTENT** :
+- Rendez votre projet attrayant pour qu'il leur soit plus facile de le mettre en favori (star) avant de partir. Plus vous avez d'étoiles, plus il est probable que des développeurs sérieux utilisent votre dépôt.
+
 - Vous réutiliserez votre code dans 6 mois. Le code que vous avez écrit il y a 6 mois est souvent indiscernable d'un code écrit par quelqu'un d'autre.
-- Vous voulez que les gens utilisent votre code car vous pensez qu'il pourrait leur être utile. Cependant, les gens doivent comprendre pourquoi votre code pourrait leur être utile avant de décider de l'utiliser.
-- Vous voulez que les gens contribuent. Si vous n'avez pas de documentation, vous passerez à côté de toute une catégorie de contributeurs.
-- Vous voulez devenir un meilleur rédacteur.
 
+- Vous voulez que les gens utilisent votre code car vous pensez qu'il pourrait leur être utile. Cependant, les gens doivent comprendre pourquoi votre code pourrait leur être utile avant de décider de l'utiliser.
+   - Vous voulez que les gens contribuent. Si vous n'avez pas de documentation, vous passerez à côté de toute une catégorie de contributeurs.
+   - Vous voulez devenir un meilleur rédacteur.
+
+---
 
 ## Bonnes pratiques<a name = "best_practices"></a>
-
-**Choses à retenir :**
-
+> **Choses à retenir :**
 - Adoptez un ton léger et amical. Considérez le lecteur comme quelqu'un qui n'a pas beaucoup de connaissances sur le sujet mais qui s'y intéresse vivement.
-- Restez concis.
-- Utilisez fréquemment des titres. Cela aère la lecture et permet souvent de créer des liens vers des informations spécifiques.
-- Faites souvent des liens vers d'autres endroits de la documentation, mais uniquement pour des informations complémentaires. Les lecteurs ne devraient pas avoir à naviguer entre plusieurs pages pour trouver une information précise. Intégrez directement l'information essentielle et ajoutez un lien s'ils veulent en savoir plus.
+   - Restez concis.
+   - Utilisez fréquemment des titres. Cela aère la lecture et permet souvent de créer des liens vers des informations spécifiques.
+
+- Faites souvent des liens vers d'autres endroits de la documentation, mais uniquement pour des informations complémentaires.
+   - Les lecteurs ne devraient pas avoir à naviguer entre plusieurs pages pour trouver une information précise.
+   - Intégrez directement l'information essentielle et ajoutez un lien s'ils veulent en savoir plus.
+
 - Utilisez autant que possible des extraits de code, des exemples de ligne de commande (CLI), etc. Montrez au lecteur ce que vous voulez dire.
-- Introduisez doucement un guide avant d'entrer dans les détails techniques. Cela donne du contexte et les lecteurs sont plus susceptibles de rester attentifs plus longtemps.
-- Il est toujours utile de décrire la fonctionnalité des différents fichiers de votre projet.
-- Utilisez toujours des pronoms épicènes (neutres en genre). Un pronom épicène est un pronom qui n'associe pas de genre à la personne dont on parle. Par exemple, en français, utiliser des formulations comme « la personne » ou « il ou elle » plutôt qu'un seul genre.
+   - Introduisez doucement un guide avant d'entrer dans les détails techniques. Cela donne du contexte et les lecteurs sont plus susceptibles de rester attentifs plus longtemps.
+   - Il est toujours utile de décrire la fonctionnalité des différents fichiers de votre projet.
+   - Utilisez toujours des pronoms épicènes (neutres en genre). Un pronom épicène est un pronom qui n'associe pas de genre à la personne dont on parle. Par exemple, en français, utiliser des formulations comme « la personne » ou « il ou elle » plutôt qu'un seul genre.
 
-**Choses à éviter :**
-
+> **Choses à éviter :**
 - Ne partez pas du principe que le lecteur connaît déjà le sujet. Si vous voulez toucher un large public, vous aurez des personnes aux profils très divers.
+
 - N'utilisez pas d'expressions idiomatiques. Écrivez avec des termes plus formels et bien définis. Cela facilite la lecture pour les personnes non francophones et la traduction du contenu.
+
 - N'alourdissez pas les explications avec des exemples trop détaillés.
+
 - N'utilisez pas de termes offensants envers un groupe quelconque. Il n'y aura jamais de bonne raison de le faire.
 
+---
 
 ## Modèles <a name = "templates"></a>
+- [README](README.md)
+- [Pull Request](.github/PULL_REQUEST_TEMPLATE.md)
+- [Issues](.github/ISSUE_TEMPLATES.md)
+- [Contribuer](.github/CONTRIBUTING.md)
+- [Code de conduite](.github/CODE_OF_CONDUCT.md)
+- [Directives de codage](docs/CODING_GUIDELINES.md)
+- [Structure de la base de code](docs//CODEBASE_STRUCTURE.md)
+- [Journal des modifications](CHANGELOG.md)
+- [TODO (À faire)](TODO.md)
 
-- [README](/fr/README_TEMPLATES)
-- [Pull Request](/fr/PULL_REQUEST_TEMPLATE.md)
-- [Issues](/fr/ISSUE_TEMPLATES)
-- [Contribuer](/fr/CONTRIBUTING.md)
-- [Code de conduite](/fr/CODE_OF_CONDUCT.md)
-- [Directives de codage](/fr/CODING_GUIDELINES.md)
-- [Structure de la base de code](/fr/CODEBASE_STRUCTURE.md)
-- [Journal des modifications](/fr/CHANGELOG.md)
-- [TODO (À faire)](/fr/TODO.md)
-
+---
 
 ## L'art de la rédaction technique <a name = "art"></a>
-
-Lectures complémentaires sur la rédaction technique depuis [www.writethedocs.org](https://www.writethedocs.org)
+> Lectures complémentaires sur la rédaction technique depuis [www.writethedocs.org](https://www.writethedocs.org)
 
 - [Rédacteurs techniques débutants](https://www.writethedocs.org/guide/#new-to-caring-about-documentation)
 - [Rédacteurs techniques expérimentés](https://www.writethedocs.org/guide/#experienced-documentarian)
@@ -92,12 +106,14 @@ Lectures complémentaires sur la rédaction technique depuis [www.writethedocs.o
 - [Ajouter des badges](https://github.com/badges/shields/blob/master/README.md#examples)
 - [Outils](https://www.writethedocs.org/guide/#tools-of-the-trade)
 
+---
 
 ## Programmes de rédaction technique <a name = "programs"></a>
 
 1. [Google Season of Docs](https://developers.google.com/season-of-docs/)
 2. [Une liste de projets open source offrant des opportunités de documentation bénévole](https://www.reddit.com/r/technicalwriting/comments/800a9a/a_list_of_open_source_projects_with_volunteer/)
 
+---
 
 ## Excellentes sources sur la rédaction technique <a name = "sources"></a>
 
@@ -115,12 +131,14 @@ Lectures complémentaires sur la rédaction technique depuis [www.writethedocs.o
 12. [Modèle de maturité des README](https://github.com/LappleApple/feedmereadmes/blob/master/README-maturity-model.md) - LappleApple
 13. [Guide de style Markdown](http://www.cirosantilli.com/markdown-style-guide/) - Ciro Santilli
 
+---
 
 ## Obtenir des retours <a name = "feedback"></a>
 
 - [feedmereadmes](https://github.com/LappleApple/feedmereadmes) - Édition et retours gratuits sur vos README pour faire grandir vos projets open source. Consultez le modèle de maturité des README pour vous aider à avancer.
 - [maintainer.io](https://maintainer.io/) - Standardisation et retours gratuits sur votre README si vous cliquez sur « Book an audit ».
 
+---
 
 ## Remerciements <a name = "acknowledgements"></a>
 
@@ -128,11 +146,12 @@ Lectures complémentaires sur la rédaction technique depuis [www.writethedocs.o
 2. [documentation-handbook](https://github.com/jamiebuilds/documentation-handbook) - jamiebuilds
 3. [Guide de la documentation](https://www.writethedocs.org/guide/) - Write the Docs
 
+---
 
 ## P.S. <a name = "ps"></a>
 
-- Ce dépôt est en développement actif. Si vous avez des améliorations ou des suggestions, veuillez ouvrir une [issue](https://github.com/race2infinity/The-Documentation-Compendium/issues/new/choose) ou soumettre une [Pull Request](/fr/CONTRIBUTING.md).
-- La page des [issues](https://github.com/race2infinity/The-Documentation-Compendium/issues) est un bon endroit à visiter si vous souhaitez prendre en charge une tâche. Elle contient une liste des fonctionnalités à implémenter prochainement.
+- Ce dépôt est en développement actif. Si vous avez des améliorations ou des suggestions, veuillez ouvrir une [issue](https://github.com/teremuhamblin/DocsPROJECTS/issues/new/choose) ou soumettre une [Pull Request](.github/CONTRIBUTING.md).
+- La page des [issues](https://github.com/teremuhamblin/DocsPROJECTS/issues) est un bon endroit à visiter si vous souhaitez prendre en charge une tâche. Elle contient une liste des fonctionnalités à implémenter prochainement.
 
 
 <p xmlns:dct="http://purl.org/dc/terms/" xmlns:vcard="http://www.w3.org/2001/vcard-rdf/3.0#">
@@ -144,7 +163,7 @@ Lectures complémentaires sur la rédaction technique depuis [www.writethedocs.o
   Dans la mesure permise par la loi,
   <a rel="dct:publisher"
      href="https://github.com/race2infinity/">
-    <span property="dct:title">Kyle Lobo</span></a>
+    <span property="dct:title">TheMadDoG.tmdg</span></a>
   a renoncé à tous les droits d'auteur et droits voisins ou connexes relatifs à
-  <span property="dct:title">The Documentation Compendium</span>.
+  <span property="dct:title">Le Recueil de Documentation</span>.
 </p>
