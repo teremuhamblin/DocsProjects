@@ -1,8 +1,8 @@
 <p align="center">
   <a href="" rel="noopener">
- <img src="https://i.imgur.com/AZ2iWek.png" alt="Project logo"></a>
+ <img src="https://i.imgur.com/AZ2iWek.png" alt="Logo du projet"></a>
 </p>
-<h3 align="center">Project Title</h3>
+<h3 align="center">Titre du projet</h3>
 
 <div align="center">
 
@@ -16,98 +16,78 @@
 
 ---
 
-<p align="center"> Few lines describing your project.
+<p align="center"> Quelques lignes décrivant votre projet.
     <br> 
 </p>
 
-## 📝 Table of Contents
-- [Problem Statement](#problem_statement)
-- [Idea / Solution](#idea)
-- [Dependencies / Limitations](#limitations)
-- [Future Scope](#future_scope)
-- [Setting up a local environment](#getting_started)
-- [Usage](#usage)
-- [Technology Stack](#tech_stack)
-- [Contributing](../CONTRIBUTING.md)
-- [Authors](#authors)
-- [Acknowledgments](#acknowledgments)
+## 📝 Table des matières
+- [Énoncé du problème](#problem_statement)
+- [Idée / Solution](#idea)
+- [Dépendances / Limites](#limitations)
+- [Perspectives d'évolution](#future_scope)
+- [Mise en place d'un environnement local](#getting_started)
+- [Utilisation](#usage)
+- [Stack technique](#tech_stack)
+- [Contribuer](../CONTRIBUTING.md)
+- [Auteurs](#authors)
+- [Remerciements](#acknowledgments)
 
-## 🧐 Problem Statement <a name = "problem_statement"></a>
-It is useful to design and follow a specific format when writing a problem statement. While there are several options
-for doing this, the following is a simple and straightforward template often used in Business Analysis to maintain
-focus on defining the problem.
+## 🧐 Énoncé du problème <a name = "problem_statement"></a>
+Il est utile de concevoir et de suivre un format précis lors de la rédaction d'un énoncé de problème. Il existe plusieurs options pour cela ; le modèle suivant, simple et direct, est souvent utilisé en analyse métier pour rester concentré sur la définition du problème.
 
-- IDEAL: This section is used to describe the desired or “to be” state of the process or product. At large, this section 
-should illustrate what the expected environment would look like once the solution is implemented.
-- REALITY: This section is used to describe the current or “as is” state of the process or product. 
-- CONSEQUENCES: This section is used to describe the impacts on the business if the problem is not fixed or improved upon.
-This includes costs associated with loss of money, time, productivity, competitive advantage, and so forth.
+- IDÉAL : cette section décrit l'état souhaité (« cible ») du processus ou du produit. De manière générale, elle doit illustrer à quoi ressemblerait l'environnement attendu une fois la solution mise en œuvre.
+- RÉALITÉ : cette section décrit l'état actuel (« existant ») du processus ou du produit.
+- CONSÉQUENCES : cette section décrit les impacts sur l'activité si le problème n'est pas corrigé ou amélioré. Cela inclut les coûts liés à la perte d'argent, de temps, de productivité, d'avantage concurrentiel, etc.
 
-Following this format will result in a workable document that can be used to understand the problem and elicit
-requirements that will lead to a winning solution. 
+Suivre ce format permet d'obtenir un document exploitable, qui aide à comprendre le problème et à recueillir les exigences menant à une solution gagnante.
 
-## 💡 Idea / Solution <a name = "idea"></a>
-This section is used to describe potential solutions. 
+## 💡 Idée / Solution <a name = "idea"></a>
+Cette section sert à décrire les solutions possibles.
 
-Once the ideal, reality, and consequences sections have been 
-completed, and understood, it becomes easier to provide a solution for solving the problem.
+Une fois les sections idéal, réalité et conséquences complétées et bien comprises, il devient plus facile de proposer une solution au problème.
 
-## ⛓️ Dependencies / Limitations <a name = "limitations"></a>
-- What are the dependencies of your project?
-- Describe each limitation in detailed but concise terms
-- Explain why each limitation exists
-- Provide the reasons why each limitation could not be overcome using the method(s) chosen to acquire.
-- Assess the impact of each limitation in relation to the overall findings and conclusions of your project, and if 
-appropriate, describe how these limitations could point to the need for further research.
+## ⛓️ Dépendances / Limites <a name = "limitations"></a>
+- Quelles sont les dépendances de votre projet ?
+- Décrivez chaque limite de manière détaillée mais concise
+- Expliquez pourquoi chaque limite existe
+- Indiquez pourquoi chaque limite n'a pas pu être surmontée avec la ou les méthodes choisies.
+- Évaluez l'impact de chaque limite sur les résultats et conclusions d'ensemble de votre projet et, le cas échéant, décrivez comment ces limites pourraient révéler la nécessité de recherches complémentaires.
 
-## 🚀 Future Scope <a name = "future_scope"></a>
-Write about what you could not develop during the course of the Hackathon; and about what your project can achieve 
-in the future.
+## 🚀 Perspectives d'évolution <a name = "future_scope"></a>
+Décrivez ce que vous n'avez pas pu développer pendant le hackathon, ainsi que ce que votre projet pourrait accomplir à l'avenir.
 
-## 🏁 Getting Started <a name = "getting_started"></a>
-These instructions will get you a copy of the project up and running on your local machine for development 
-and testing purposes. See [deployment](#deployment) for notes on how to deploy the project on a live system.
+## 🏁 Pour commencer <a name = "getting_started"></a>
+Ces instructions vous permettront d'obtenir une copie du projet en état de fonctionnement sur votre machine locale, à des fins de développement et de test. Consultez la section [déploiement](#deployment) pour savoir comment déployer le projet sur un système en production.
 
-### Prerequisites
+### Prérequis
 
-What things you need to install the software and how to install them.
+Les éléments dont vous avez besoin pour installer le logiciel et comment les installer.
 
-```
-Give examples
-```
+## Donner des exemples 
+### Installation
+1. Une série d'exemples étape par étape qui vous indiquent comment mettre en place un environnement de développement.
+2. Décrivez ce que fera l'étape
 
-### Installing
+### Donner l'exemple 
+> Et recommencez
 
-A step by step series of examples that tell you how to get a development env running.
+### Jusqu'à la fin 
+### 🎈 Utilisation <a name="usage"></a>
+- Ajoutez des notes sur la façon d'utiliser le système.
 
-Say what the step will be
+## ⛏️ Technologies utilisées <a name = "tech_stack"></a>
+- [MongoDB](https://www.mongodb.com/) - Base de données
+- [Express](https://expressjs.com/) - Framework serveur
+- [VueJs](https://vuejs.org/) - Framework web
+- [NodeJs](https://nodejs.org/en/) - Environnement serveur
 
-```
-Give the example
-```
+## ✍️ Auteurs <a name = "authors"></a>
+- [@TheMadDoG.tmdg](https://github.com/teremuhamblin) - Idée et travail initial
 
-And repeat
+Consultez également la liste des [Contributeurs](https://github.com/teremuhamblin/DocsPROJECTS/contributors) qui ont participé à ce projet.
 
-```
-until finished
-```
-
-## 🎈 Usage <a name="usage"></a>
-Add notes about how to use the system.
-
-## ⛏️ Built With <a name = "tech_stack"></a>
-- [MongoDB](https://www.mongodb.com/) - Database
-- [Express](https://expressjs.com/) - Server Framework
-- [VueJs](https://vuejs.org/) - Web Framework
-- [NodeJs](https://nodejs.org/en/) - Server Environment
-
-## ✍️ Authors <a name = "authors"></a>
-- [@kylelobo](https://github.com/kylelobo) - Idea & Initial work
-
-See also the list of [contributors](https://github.com/kylelobo/The-Documentation-Compendium/contributors) 
-who participated in this project.
-
-## 🎉 Acknowledgments <a name = "acknowledgments"></a>
-- Hat tip to anyone whose code was used
+## 🎉 Remerciements <a name = "acknowledgments"></a>
+- Un grand merci à toute personne dont le code a été utilisé
 - Inspiration
-- References
+- Références
+
