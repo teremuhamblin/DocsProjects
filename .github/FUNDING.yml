@@ -1,4 +1,13 @@
-# These are supported funding model platforms
-
-# custom: teremuhamblin 
-# patreon: TheMadDoG.tmdg 
+ # Plateformes de financement prises en charge
+github: [teremuhamblin] # Jusqu'à 4 noms d'utilisateur GitHub Sponsors
+# patreon: # Un seul nom d'utilisateur Patreon
+# open_collective: # Un seul nom d'utilisateur Open Collective
+# ko_fi: # Un seul nom d'utilisateur Ko-fi
+# liberapay: # Un seul nom d'utilisateur Liberapay
+# buy_me_a_coffee: # Un seul nom d'utilisateur Buy Me a Coffee
+# polar: # Un seul nom d'utilisateur Polar
+# thanks_dev: # Format : u/gh/NOM_UTILISATEUR
+# issuehunt: # Un seul nom d'utilisateur IssueHunt
+# tidelift: # Format : nom-plateforme/nom-paquet, ex. npm/babel
+# community_bridge: # Nom du projet LFX Mentorship
+custom: ["https://github.com/teremuhamblin/DocsPROJECTS"] # Jusqu'à 4 URL personnalisées
