@@ -1,0 +1,24 @@
+version: 2
+updates:
+  # Met à jour les actions utilisées dans .github/workflows
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
+      timezone: "Europe/Paris"
+    commit-message:
+      prefix: "ci"
+    labels:
+      - "dependencies"
+      - "documentation"
+    open-pull-requests-limit: 5
+
+  # À décommenter si le dépôt contient un package.json (ex. markdownlint)
+  # - package-ecosystem: "npm"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "monthly"
+  #   labels:
+  #     - "dependencies"
