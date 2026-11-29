@@ -1,9 +1,9 @@
 <p align="center">
   <a href="" rel="noopener">
- <img width=200px height=200px src="https://i.imgur.com/6wj0hh6.jpg" alt="Project logo"></a>
+ <img width=200px height=200px src="https://i.imgur.com/6wj0hh6.jpg" alt="Logo du projet"></a>
 </p>
 
-<h3 align="center">Project Title</h3>
+<h3 align="center">Titre du projet</h3>
 
 <div align="center">
 
@@ -16,86 +16,70 @@
 
 ---
 
-<p align="center"> Few lines describing your project.
+<p align="center"> Quelques lignes décrivant votre projet.
     <br> 
 </p>
 
-## 📝 Table of Contents
-- [About](#about)
-- [Getting Started](#getting_started)
-- [Deployment](#deployment)
-- [Usage](#usage)
-- [Built Using](#built_using)
+## 📝 Table des matières
+- [À propos](#about)
+- [Pour commencer](#getting_started)
+- [Déploiement](#deployment)
+- [Utilisation](#usage)
+- [Technologies utilisées](#built_using)
 - [TODO](../TODO.md)
-- [Contributing](../CONTRIBUTING.md)
-- [Authors](#authors)
-- [Acknowledgments](#acknowledgement)
+- [Contribuer](../CONTRIBUTING.md)
+- [Auteurs](#authors)
+- [Remerciements](#acknowledgement)
 
-## 🧐 About <a name = "about"></a>
-Write about 1-2 paragraphs describing the purpose of your project.
+## 🧐 À propos <a name = "about"></a>
+Rédigez un ou deux paragraphes décrivant l'objectif de votre projet.
 
-## 🏁 Getting Started <a name = "getting_started"></a>
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See [deployment](#deployment) for notes on how to deploy the project on a live system.
+## 🏁 Pour commencer <a name = "getting_started"></a>
+Ces instructions vous permettront d'obtenir une copie du projet en état de fonctionnement sur votre machine locale, à des fins de développement et de test. Consultez la section [déploiement](#deployment) pour savoir comment déployer le projet sur un système en production.
 
-### Prerequisites
-What things you need to install the software and how to install them.
+### Prérequis
+> Les éléments dont vous avez besoin pour installer le logiciel et comment les installer.
 
-```
-Give examples
-```
+## Donner des exemples
+### Installation
+1. Une série d'exemples étape par étape qui vous indiquent comment mettre en place un environnement de développement.
+2. Décrivez ce que fera l'étape
 
-### Installing
-A step by step series of examples that tell you how to get a development env running.
+### Donner l'exemple
+> Et recommencez
 
-Say what the step will be
+### Jusqu'à la fin
+- Terminez par un exemple d'extraction de données du système ou d'utilisation pour une petite démonstration.
 
-```
-Give the example
-```
+## 🔧 Exécution des tests <a name = "tests"></a>
+- Expliquez comment lancer les tests automatisés pour ce système.
 
-And repeat
+### Tests de bout en bout
+- Expliquez ce que ces tests vérifient et pourquoi.
+> Donner un exemple
 
-```
-until finished
-```
+### Tests de style de code
+Expliquez ce que ces tests vérifient et pourquoi.
+- Donner un exemple
 
-End with an example of getting some data out of the system or using it for a little demo.
+## 🎈 Utilisation <a name="usage"></a>
+Ajoutez des notes sur la façon d'utiliser le système.
 
-## 🔧 Running the tests <a name = "tests"></a>
-Explain how to run the automated tests for this system.
+## 🚀 Déploiement <a name = "deployment"></a>
+Ajoutez des notes supplémentaires sur la façon de déployer ce projet sur un système en production.
 
-### Break down into end to end tests
-Explain what these tests test and why
+## ⛏️ Technologies utilisées <a name = "built_using"></a>
+- [MongoDB](https://www.mongodb.com/) - Base de données
+- [Express](https://expressjs.com/) - Framework serveur
+- [VueJs](https://vuejs.org/) - Framework web
+- [NodeJs](https://nodejs.org/en/) - Environnement serveur
 
-```
-Give an example
-```
+## ✍️ Auteurs <a name = "authors"></a>
+- [@TheMadDoG.tmdg](https://github.com/teremuhamblin) - Idée et travail initial
 
-### And coding style tests
-Explain what these tests test and why
+Consultez également la liste des [contributeurs](https://github.com/teremuhamblin/DocsPROJECTS/contributors) qui ont participé à ce projet.
 
-```
-Give an example
-```
-
-## 🎈 Usage <a name="usage"></a>
-Add notes about how to use the system.
-
-## 🚀 Deployment <a name = "deployment"></a>
-Add additional notes about how to deploy this on a live system.
-
-## ⛏️ Built Using <a name = "built_using"></a>
-- [MongoDB](https://www.mongodb.com/) - Database
-- [Express](https://expressjs.com/) - Server Framework
-- [VueJs](https://vuejs.org/) - Web Framework
-- [NodeJs](https://nodejs.org/en/) - Server Environment
-
-## ✍️ Authors <a name = "authors"></a>
-- [@kylelobo](https://github.com/kylelobo) - Idea & Initial work
-
-See also the list of [contributors](https://github.com/kylelobo/The-Documentation-Compendium/contributors) who participated in this project.
-
-## 🎉 Acknowledgements <a name = "acknowledgement"></a>
-- Hat tip to anyone whose code was used
+## 🎉 Remerciements <a name = "acknowledgement"></a>
+- Un grand merci à toute personne dont le code a été utilisé
 - Inspiration
-- References
+- Références
