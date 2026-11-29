@@ -9,6 +9,9 @@
 <div align="center">
 
   [![Tweet](https://img.shields.io/twitter/url/https/shields.io.svg?style=social)](https://twitter.com/intent/tweet?text=%F0%9F%93%A2%20Various%20README%20templates%20and%20tips%20on%20writing%20high-quality%20documentation%20that%20people%20want%20to%20read.&url=https://github.com/race2infinity/The-Documentation-Compendium)
+
+--- 
+ 
   [![Status](https://img.shields.io/badge/status-active-success.svg)]()
   [![GitHub Issues](https://img.shields.io/github/issues/teremuhamblin/DicsPROJECTS.svg)](https://github.com/teremuhamblin/DocsPROJECTS/issues)
   [![GitHub Pull Requests](https://img.shields.io/github/issues-pr/teremuhamblin/DocsPROJECTS.svg)](https://github.com/teremuhamblin/DocsPROJECTS/pulls)
@@ -43,6 +46,7 @@
 ---
 
 ## Pourquoi devez-vous documenter votre projet ? <a name = "why_document"></a>
+```text
 - Peu importe la qualité de votre logiciel :
    - Si la documentation n'est pas assez bonne, les gens ne l'utiliseront pas.
    - Et même si, pour une raison quelconque, ils sont obligés de l'utiliser, sans une bonne documentation, ils ne l'utiliseront pas de manière efficace ni de la façon dont vous le souhaiteriez.
@@ -55,6 +59,7 @@
 - Vous voulez que les gens utilisent votre code car vous pensez qu'il pourrait leur être utile. Cependant, les gens doivent comprendre pourquoi votre code pourrait leur être utile avant de décider de l'utiliser.
    - Vous voulez que les gens contribuent. Si vous n'avez pas de documentation, vous passerez à côté de toute une catégorie de contributeurs.
    - Vous voulez devenir un meilleur rédacteur.
+```
 
 ---
 
@@ -85,6 +90,7 @@
 ---
 
 ## Modèles <a name = "templates"></a>
+```markdown
 - [README](README.md)
 - [Pull Request](.github/PULL_REQUEST_TEMPLATE.md)
 - [Issues](.github/ISSUE_TEMPLATE/issue.md)
@@ -94,6 +100,7 @@
 - [Structure de la base de code](docs//CODEBASE_STRUCTURE.md)
 - [Journal des modifications](CHANGELOG.md)
 - [TODO (À faire)](docs/TODO.md)
+```
 
 ---
 
