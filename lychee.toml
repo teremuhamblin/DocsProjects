@@ -1,0 +1,14 @@
+max_retries = 2
+timeout = 20
+accept = ["200..=299", "403", "429"]
+exclude = [
+  "img.shields.io",
+  "capsule-render.vercel.app",
+  "readme-typing-svg.demolab.com",
+  "contrib.rocks",
+  "api.star-history.com",
+  "twitter.com/intent",
+  "facebook.com/sharer",
+  "linkedin.com/shareArticle",
+  "reddit.com/submit"
+]
