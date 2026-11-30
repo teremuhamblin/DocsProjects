@@ -24,10 +24,14 @@
 
 <div align="center">
 
+---
+
 [![Release](https://img.shields.io/github/v/release/teremuhamblin/DocsPROJECTS?include_prereleases&style=for-the-badge&color=FF4500&labelColor=0D1117&logo=github&logoColor=white)](https://github.com/teremuhamblin/DocsPROJECTS/releases)
 [![Étoiles](https://img.shields.io/github/stars/teremuhamblin/DocsPROJECTS?style=for-the-badge&color=FF4500&labelColor=0D1117&logo=github&logoColor=white)](https://github.com/teremuhamblin/DocsPROJECTS/stargazers)
 [![Licence](https://img.shields.io/badge/Licence-CC0-FF4500?style=for-the-badge&labelColor=0D1117&logo=creativecommons&logoColor=white)](http://creativecommons.org/publicdomain/zero/1.0/)
 [![Statut](https://img.shields.io/badge/Statut-actif-FF4500?style=for-the-badge&labelColor=0D1117)](ROADMAP.md)
+
+---
 
 [![Issues](https://img.shields.io/github/issues/teremuhamblin/DocsPROJECTS?style=flat-square&color=FF4500&labelColor=0D1117)](https://github.com/teremuhamblin/DocsPROJECTS/issues)
 [![Pull Requests](https://img.shields.io/github/issues-pr/teremuhamblin/DocsPROJECTS?style=flat-square&color=FF4500&labelColor=0D1117)](https://github.com/teremuhamblin/DocsPROJECTS/pulls)
@@ -37,6 +41,8 @@
 [![Mermaid](https://img.shields.io/badge/Mermaid-diagrammes-FF4500?style=flat-square&labelColor=0D1117&logo=mermaid&logoColor=white)](https://mermaid.js.org/)
 [![Dependabot](https://img.shields.io/badge/Dependabot-actif-FF4500?style=flat-square&labelColor=0D1117&logo=dependabot&logoColor=white)](.github/dependabot.yml)
 [![SemVer](https://img.shields.io/badge/SemVer-2.0.0-FF4500?style=flat-square&labelColor=0D1117)](http://semver.org/)
+
+---
 
 **📣 Partager le projet**
 
