@@ -69,9 +69,12 @@ flowchart LR
     B -->|"Gagner du temps"| E["🧩 Modèles"]
     B -->|"Aller plus loin"| F["🎓 Rédaction technique"]
     B -->|"Contribuer"| G["🤝 Contribuer"]
-    C --> D --> E
-    classDef accent fill:#FF4500,stroke:#0D1117,color:#FFFFFF;
-    class A,B accent;
+    C --> D
+    D --> E
+
+    classDef accent fill:#FF4500,stroke:#0D1117,color:#FFFFFF
+    class A accent
+    class B accent
 ```
 
 | # | Section | Contenu | Pour qui ? | Lecture |
