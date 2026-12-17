@@ -10,3 +10,4 @@ github: [teremuhamblin] # Jusqu'à 4 noms d'utilisateur GitHub Sponsors
 # issuehunt: # Un seul nom d'utilisateur IssueHunt
 # tidelift: # Format : nom-plateforme/nom-paquet, ex. npm/babel
 # community_bridge: # Nom du projet LFX Mentorship
+custom: [https://github.com/teremuhamblin]
