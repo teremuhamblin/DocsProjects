@@ -1,12 +1,11 @@
 # DocsProjects
-- Le recueil de documentation
+### Le recueil de documentation
 
 Des modèles et des repères pratiques pour créer une documentation claire, utile et facile à maintenir.
 
 ---
 
 [![CI](https://github.com/teremuhamblin/DocsProjects/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/teremuhamblin/DocsProjects/actions/workflows/ci.yml)
-[![Lint Markdown](https://github.com/teremuhamblin/DocsProjects/actions/workflows/lint.yml/badge.svg?branch=main)](https://github.com/teremuhamblin/DocsProjects/actions/workflows/lint.yml)
 
 ---
 
