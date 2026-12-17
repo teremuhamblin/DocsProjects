@@ -1,12 +1,14 @@
-### Votre liste de vérification pour cette pull request
-🚨 Veuillez consulter les [directives de contribution](./CONTRIBUTING.md) de ce dépôt.
+## Résumé
 
-- [ ] Assurez-vous de demander à **tirer une branche de type topic/feature/bugfix** (côté droit). Ne demandez pas votre branche master !
-- [ ] Assurez-vous de faire une pull request contre la **branche fooBar** (côté gauche).
-- [ ] Vérifiez que le style du message du commit, voire de tous les commits, correspond à la structure demandée.
-- [ ] Vérifiez que vos ajouts de code ne font échouer ni les vérifications de linting ni les tests unitaires.
+Décrivez le changement et le besoin auquel il répond.
 
-### Description
-Veuillez décrire votre pull request.
+## Vérifications
 
-❤️ Merci !
+- [ ] J'ai relu le rendu et vérifié les liens modifiés.
+- [ ] J'ai lancé ou consulté les vérifications pertinentes.
+- [ ] J'ai mis à jour le journal des modifications si le changement est notable.
+- [ ] J'ai lié l'issue associée, le cas échéant.
+
+## Contexte complémentaire
+
+Ajoutez les informations nécessaires à la relecture.

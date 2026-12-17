@@ -1,112 +1,60 @@
-<p align="center">
-  <a href="" rel="noopener">
- <img width=200px height=200px src="https://i.imgur.com/6wj0hh6.jpg" alt="Logo du projet IoT"></a>
-</p>
+# Nom du projet IoT
 
-<h3 align="center">Nom du projet IoT</h3>
+> [Décrivez le besoin couvert, les objets connectés et le résultat attendu.]
 
-<div align="center">
+## Architecture
 
-  [![Status](https://img.shields.io/badge/status-active-success.svg)]()
-  [![Platform](https://img.shields.io/badge/platform-iot-orange.svg)]()
-  [![GitHub Issues](https://img.shields.io/github/issues/kylelobo/The-Documentation-Compendium.svg)](https://github.com/kylelobo/The-Documentation-Compendium/issues)
-  [![GitHub Pull Requests](https://img.shields.io/github/issues-pr/kylelobo/The-Documentation-Compendium.svg)](https://github.com/kylelobo/The-Documentation-Compendium/pulls)
-  [![License](https://img.shields.io/badge/license-MIT-blue.svg)](/LICENSE)
+Décrivez le parcours des données, du capteur jusqu'à l'interface ou l'actionneur. Précisez les protocoles utilisés et les composants qui peuvent fonctionner hors ligne.
 
-</div>
+```text
+[Capteur] → [Microcontrôleur] → [Réseau / protocole] → [Service] → [Interface ou actionneur]
+```
 
----
+## Matériel
 
-<p align="center"> 📡 Quelques lignes décrivant votre projet IoT et les objets connectés utilisés.
-    <br>
-</p>
+| Élément | Modèle ou version | Rôle | Notes |
+| --- | --- | --- | --- |
+| Microcontrôleur | [modèle] | [traitement / communication] | [interfaces utilisées] |
+| Capteur | [modèle] | [mesure] | [plage et précision pertinentes] |
+| Actionneur | [modèle ou aucun] | [action] | [contraintes d'alimentation] |
+| Alimentation | [caractéristiques] | [alimentation du système] | [tension et courant requis] |
 
-## 📝 Table des matières
-- [À propos](#about)
-- [Architecture](#architecture)
-- [Matériel requis](#hardware)
-- [Pour commencer](#getting_started)
-- [Exécution des tests](#tests)
-- [Utilisation](#usage)
-- [Déploiement](#deployment)
-- [Technologies utilisées](#built_using)
-- [TODO](../TODO.md)
-- [Contribuer](../CONTRIBUTING.md)
-- [Auteurs](#authors)
-- [Remerciements](#acknowledgement)
+Indiquez les broches, les tensions logiques, les connecteurs et les versions de carte nécessaires. Ajoutez un schéma de câblage lisible si cela facilite le montage.
 
-## 🧐 À propos <a name = "about"></a>
-Rédigez un ou deux paragraphes décrivant l'objectif de votre projet IoT : quel problème il résout, quelles données sont collectées et quelles actions sont déclenchées.
+> **Sécurité :** décrivez les risques électriques, mécaniques ou environnementaux pertinents. Ne suggérez pas de manipuler le secteur ou un équipement dangereux sans compétences, protections et supervision adaptées.
 
-## 🧩 Architecture <a name = "architecture"></a>
-Décrivez le flux de données de bout en bout :
+## Firmware et logiciel
 
-1. Les capteurs collectent les mesures (température, humidité, mouvement, etc.).
-2. Le microcontrôleur les envoie via Wi-Fi, Bluetooth, LoRa ou Zigbee.
-3. Un broker (par exemple MQTT) reçoit et distribue les messages.
-4. Le serveur stocke les données et les affiche dans un tableau de bord.
-5. Les actionneurs réagissent selon des règles définies.
+- Outils et versions : [IDE, compilateur, bibliothèques]
+- Firmware : [lien ou chemin]
+- Services et protocoles : [MQTT, HTTP, Bluetooth, etc.]
 
-## 🔌 Matériel requis <a name = "hardware"></a>
-- Microcontrôleur : ESP32 / ESP8266 / Raspberry Pi
-- Capteurs : DHT22, PIR, etc.
-- Actionneurs : relais, LED, buzzer, etc.
-- Alimentation et câblage
+## Installation et mise en service
 
-## 🏁 Pour commencer <a name = "getting_started"></a>
-Ces instructions vous permettront d'obtenir une copie du projet en état de fonctionnement sur votre machine locale, à des fins de développement et de test. Consultez la section [déploiement](#deployment) pour savoir comment déployer le projet sur un système en production.
+1. [Vérifier le matériel et le câblage.]
+2. [Configurer le firmware sans intégrer de secrets au dépôt.]
+3. [Compiler et téléverser le firmware.]
+4. [Vérifier les mesures et la communication.]
 
-### Prérequis
+```bash
+[Commandes vérifiées, si applicable]
+```
 
-Les éléments dont vous avez besoin pour installer le logiciel et le firmware, et comment les installer.
+## Configuration et données
 
-## Donner des exemples
-### Installation
-1. Une série d'exemples étape par étape qui vous indiquent comment mettre en place un environnement de développement.
-2. Décrivez ce que fera l'étape
+Documentez les paramètres réseau, les topics ou points d'accès, le format et la fréquence des mesures, ainsi que leur durée de conservation. Ne publiez pas de mots de passe ni de clés.
 
-### Donner l'exemple 
-> ET RECOMMENCER
+## Tests, diagnostic et limites
 
-### Jusqu'à la fin 
-- Terminez par un exemple de récupération de données depuis un capteur ou de démonstration.
+- Tests : [vérifications logicielles et matérielles]
+- Dépannage : [symptôme → vérifications]
+- Limites : [portée radio, précision, autonomie, fonctionnement hors ligne]
 
-## 🔧 Exécution des tests <a name = "tests"></a>
-Expliquez comment lancer les tests automatisés et les vérifications matérielles.
+## Déploiement et maintenance
 
-### Tests de bout en bout
-Expliquez ce que ces tests vérifient (de la mesure du capteur à l'affichage) et pourquoi.
+Décrivez le lieu et les conditions d'installation, les mises à jour du firmware, la surveillance et la procédure de récupération.
 
-### Donner un exemple 
-### Tests de style de code
-Expliquez ce que ces tests vérifient et pourquoi
-> Donner un exemple
+## Licence et assistance
 
-### 🎈 Utilisation <a name = "usage"></a>
-Ajoutez des notes sur la façon d'utiliser le système, par exemple les topics MQTT, les commandes ou l'accès au tableau de bord.
-> ***mon-projet/capteur/temperature***
-
-
-## 🚀 Déploiement <a name = "deployment"></a>
-Ajoutez des notes supplémentaires sur la façon de déployer ce projet sur un système en production (flashage du firmware, configuration du broker, sécurisation des accès).
-
-## ⛏️ Technologies utilisées <a name = "built_using"></a>
-- [ESP32](https://www.espressif.com/) - Microcontrôleur
-- [MQTT](https://mqtt.org/) - Protocole de messagerie
-- [Node-RED](https://nodered.org/) - Automatisation des flux
-- [InfluxDB](https://www.influxdata.com/) - Base de données temporelle
-- [Grafana](https://grafana.com/) - Tableau de bord
-
-## ✍️ Auteurs <a name = "authors"></a>
-- [@teremuhamblin](https://github.com/teremuhamblin) - Idée et travail initial
-
-Consultez également la liste des [contributeurs](https://github.com/teremuhamblin/DocsPROJECTS/contributors) qui ont participé à ce projet.
-
-## 🎉 Remerciements <a name = "acknowledgement"></a>
-- Un grand merci à toute personne dont le code a été utilisé
-- Inspiration
-- Références
-
-
-
-
+- Licence : [nom et lien]
+- Questions ou problèmes : [lien]

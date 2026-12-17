@@ -1,11 +1,11 @@
 <h1 align="center">📜 Code de conduite</h1>
-<p align="center">DocsPROJECTS · Le Recueil de Documentation · <code>v1.0 Stable</code></p>
+<p align="center">DocsProjects · Le Recueil de Documentation</p>
 
 <div align="center">
 
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-1.4-FF4500?style=for-the-badge&labelColor=0D1117)](https://www.contributor-covenant.org/version/1/4/code-of-conduct.html)
 [![Communauté](https://img.shields.io/badge/Communauté-inclusive-FF4500?style=flat-square&labelColor=0D1117)](CONTRIBUTING.md)
-[![Licence](https://img.shields.io/badge/Licence-CC0-FF4500?style=flat-square&labelColor=0D1117)](http://creativecommons.org/publicdomain/zero/1.0/)
+[![Licence GPL-3.0](https://img.shields.io/github/license/teremuhamblin/DocsProjects?style=flat-square)](../LICENSE)
 
 </div>
 
@@ -62,7 +62,7 @@ La représentation d'un projet peut être ultérieurement définie et précisée
 ## 📨 Application et signalement
 
 > [!IMPORTANT]
-> Pour signaler un comportement abusif, harcelant ou autrement inacceptable, contactez l'équipe du projet à l'adresse : **[VOTRE ADRESSE E-MAIL]**.
+> Pour signaler un comportement abusif, harcelant ou autrement inacceptable, contactez la personne mainteneuse via son [profil GitHub](https://github.com/teremuhamblin) et demandez un canal privé. Ne publiez pas de détails sensibles dans une issue ou une pull request.
 
 Toutes les plaintes sont examinées et étudiées, et donnent lieu à une réponse jugée nécessaire et appropriée aux circonstances. L'équipe du projet est tenue de maintenir la confidentialité concernant la personne qui signale un incident. De plus amples détails sur les politiques d'application spécifiques peuvent être publiés séparément.
 
@@ -99,4 +99,3 @@ Pour obtenir des réponses aux questions fréquentes sur ce code de conduite, co
 ---
 
 <p align="center">Ensemble, construisons une communauté accueillante. 🧡</p>
-<p align="center"><sub>📅 Dernière mise à jour : 2026-11-29 · ✍️ DocsPROJECTS · v1.0 Stable</sub></p>
