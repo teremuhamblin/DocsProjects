@@ -1,32 +1,23 @@
-# Directives de codage
+# Conventions de rédaction et de Markdown
 
-- Vous pouvez valider que votre code est conforme à ces directives en exécutant **`stuff/php-format.py validate`**
-- Tabulations, pas d'espaces
-- La fin de ligne doit être de style Unix (**`\n`**), et non de style Windows (**`\r\n`**)
-- L'accolade ouvrante se place sur la même ligne que la dernière instruction
+Ce dépôt contient principalement du Markdown et des fichiers de configuration. Les changements doivent rester faciles à lire, à relire et à maintenir.
 
----
+## Rédaction
 
-```text
-if (condition) {
-    stuff;
-}
-```
+- Commencez par l'information utile et adressez-vous directement à la personne qui lit.
+- Utilisez des titres descriptifs et une hiérarchie régulière (`#`, puis `##`, puis `###`).
+- Préférez des paragraphes courts, des listes sobres et des termes cohérents.
+- Distinguez les exemples des instructions à suivre et signalez clairement les valeurs à remplacer.
+- N'inventez pas de fonctionnalités, de résultats, de dates, de contacts ou d'engagements.
 
----
+## Markdown et liens
 
-```text
-- Un espace entre les mots-clés et les parenthèses pour : **`if`, `else`, `while`, `switch`, `catch`, `function`**
-- Les appels de fonction n'ont pas d'espace avant les parenthèses
-- Aucun espace n'est laissé à l'intérieur des parenthèses
-- Un espace après chaque virgule, mais sans espace avant
-- Tous les opérateurs binaires doivent avoir un espace avant et un espace après
-- Il ne doit pas y avoir plus d'une ligne vide consécutive
-- Il ne doit pas y avoir de commentaires vides
-- Vous ne devez pas utiliser de commentaires en bloc **`/ * ... * /`**, uniquement des commentaires de ligne **`// ...`**
-- Les changements de fonctionnalité doivent être accompagnés de leurs tests respectifs nouveaux / modifiés
-- Les exceptions doivent être utilisées pour signaler les états erronés. L'utilisation de fonctions qui renvoient true / false est autorisée lorsqu'il s'agit de valeurs attendues
-- Utilisez [RAII] (http://en.wikipedia.org/wiki/Resource_Acquisition_Is_Initialization) lorsque c'est approprié, principalement dans l'administration des ressources (fichiers, etc...)
-```
+- Utilisez des clôtures de code avec le langage approprié, par exemple `bash`, `yaml` ou `markdown`.
+- Préférez les liens relatifs pour les fichiers du dépôt et vérifiez leur casse.
+- Utilisez des destinations HTTPS lorsque le service les prend en charge.
+- Ajoutez un texte alternatif descriptif aux images informatives ; évitez les images décoratives qui n'apportent pas de valeur.
+- Vérifiez que les ancres internes existent après tout changement de titre.
 
----
+## Vérifications
+
+Les pull requests exécutent les contrôles configurés dans `.github/workflows/`. Avant l'envoi, prévisualisez les changements, vérifiez les liens modifiés et lancez les contrôles pertinents si les outils sont disponibles localement.

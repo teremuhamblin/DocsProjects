@@ -1,11 +1,11 @@
 <h1 align="center">🔒 Politique de sécurité</h1>
-<p align="center">DocsPROJECTS · Le Recueil de Documentation · <code>v1.0 Stable</code></p>
+<p align="center">DocsProjects · Le Recueil de Documentation</p>
 
 <div align="center">
 
 [![Sécurité](https://img.shields.io/badge/Sécurité-signalement%20privé-FF4500?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white)](https://github.com/teremuhamblin/DocsPROJECTS/security/advisories/new)
 [![Dependabot](https://img.shields.io/badge/Dependabot-actif-FF4500?style=flat-square&labelColor=0D1117&logo=dependabot&logoColor=white)](dependabot.yml)
-[![Licence](https://img.shields.io/badge/Licence-CC0-FF4500?style=flat-square&labelColor=0D1117)](http://creativecommons.org/publicdomain/zero/1.0/)
+[![Licence GPL-3.0](https://img.shields.io/github/license/teremuhamblin/DocsProjects?style=flat-square)](../LICENSE)
 
 </div>
 
@@ -29,12 +29,12 @@ Merci de contribuer à la sécurité de DocsPROJECTS. Ce document explique comme
 
 | Version | Statut | Correctifs de sécurité |
 |---------|:------:|:----------------------:|
-| `v1.1.0-rc.1` (pré-version) | 🚧 En préparation | ✅ |
+| `v1.1.0-rc.1` (pré-version) | ✅ Publiée | ✅ |
 | `v1.0` | ✅ Stable | ✅ |
 | Versions antérieures | ❌ Non publiées | ❌ |
 
 > [!NOTE]
-> Seule la dernière version stable et la pré-version en cours reçoivent des correctifs. Une fois la `v1.1.0` publiée, ce tableau sera mis à jour.
+> La pré-version et la dernière version stable publiée sont prises en charge. Ce tableau sera mis à jour à chaque nouvelle release.
 
 ## 🎯 Périmètre
 
@@ -103,7 +103,7 @@ flowchart LR
 ## 🛡️ Mesures en place
 
 - 📦 **Dependabot** met à jour chaque semaine les GitHub Actions utilisées par le dépôt (voir [`dependabot.yml`](dependabot.yml)).
-- 🔗 **Vérification des liens** et **lint Markdown** : prévus dans la v1.1 pour repérer les liens suspects ou cassés.
+- 🔗 **Vérification des liens** et **lint Markdown** s'exécutent dans les workflows GitHub Actions pour repérer les liens cassés et les erreurs de formatage.
 - 👀 **Relecture** obligatoire de chaque Pull Request avant fusion (voir [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## ✅ Bonnes pratiques
@@ -127,4 +127,3 @@ Avant de contribuer, vérifiez que votre modification :
 ---
 
 <p align="center">Merci de protéger la communauté DocsPROJECTS ! 🧡</p>
-<p align="center"><sub>📅 Dernière mise à jour : 2026-11-29 · ✍️ DocsPROJECTS · v1.0 Stable</sub></p>

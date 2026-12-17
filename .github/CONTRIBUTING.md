@@ -1,10 +1,10 @@
 <h1 align="center">🤝 Guide de contribution</h1>
-<p align="center">DocsPROJECTS · Le Recueil de Documentation · <code>v1.0 Stable</code></p>
+<p align="center">DocsProjects · Le Recueil de Documentation</p>
 
 <div align="center">
 
 [![Contributions](https://img.shields.io/badge/Contributions-bienvenues-FF4500?style=for-the-badge&labelColor=0D1117)](https://github.com/teremuhamblin/DocsPROJECTS/pulls)
-[![Licence](https://img.shields.io/badge/Licence-CC0-FF4500?style=for-the-badge&labelColor=0D1117)](http://creativecommons.org/publicdomain/zero/1.0/)
+[![Licence GPL-3.0](https://img.shields.io/github/license/teremuhamblin/DocsProjects?style=for-the-badge)](../LICENSE)
 [![SemVer](https://img.shields.io/badge/SemVer-2.0.0-FF4500?style=flat-square&labelColor=0D1117)](http://semver.org/)
 
 </div>
@@ -25,7 +25,7 @@ Merci de l'intérêt que vous portez à DocsPROJECTS ! 🎉 Ce guide explique co
 | 6 | [🕓 Journal des modifications](#journal-des-modifications) | Documenter votre changement |
 | 7 | [✅ Checklist](#checklist-avant-envoi) | Valider avant l'envoi |
 | 8 | [👀 Relecture](#relecture-et-fusion) | Comprendre le processus |
-| 9 | [❓ Aide](#besoin-daide-) | Poser une question |
+| 9 | [❓ Aide](#besoin-daide) | Poser une question |
 
 ---
 
@@ -138,7 +138,7 @@ Format : `type: description courte à l'impératif`
 
 ### 📝 Règles de rédaction
 
-Elles reprennent les [bonnes pratiques du README](../README.md#best_practices) :
+Elles reprennent les [principes du README](../README.md#principes-de-rédaction) :
 
 - ✅ Ton clair, amical et concis, avec des titres fréquents.
 - ✅ Information essentielle intégrée, liens uniquement pour aller plus loin.
@@ -152,7 +152,7 @@ Elles reprennent les [bonnes pratiques du README](../README.md#best_practices) :
 - Un seul titre `#` par fichier, puis une hiérarchie `##`, `###`.
 - Blocs de code avec le langage indiqué (`bash`, `yaml`, `markdown`).
 - Noms de fichiers sans espace ni accent, en `MAJUSCULES` pour les fichiers de gouvernance.
-- Liens relatifs pour les fichiers du dépôt (`docs/STRUCTURE.md`) et sans double slash.
+- Liens relatifs pour les fichiers du dépôt et respect de la casse exacte des chemins.
 - Ancres existantes conservées pour ne pas casser les liens internes.
 
 ## 🕓 Journal des modifications
@@ -190,7 +190,7 @@ Exemple :
 - [ ] J'ai mis à jour le `README.md` ou la `ROADMAP.md` si nécessaire
 
 > [!TIP]
-> Quand elles seront en place (prévues dans la v1.1), les Actions GitHub de vérification des liens et de `markdownlint` s'exécuteront automatiquement sur votre Pull Request. En local, vous pouvez utiliser [markdownlint](https://github.com/DavidAnson/markdownlint) et [lychee](https://github.com/lycheeverse/lychee).
+> Les Actions GitHub vérifient les liens et la qualité Markdown de chaque Pull Request. Consultez l'onglet **Checks** de la pull request pour connaître le résultat.
 
 ## 👀 Relecture et fusion
 
@@ -205,15 +205,14 @@ Exemple :
 
 ## ⚖️ Licence
 
-Le projet est placé dans le domaine public sous [CC0](http://creativecommons.org/publicdomain/zero/1.0/). En contribuant, vous acceptez que votre contribution soit publiée sous cette même licence.
+Le dépôt est distribué sous licence [GNU General Public License v3.0](../LICENSE). Les contributions intégrées au projet sont publiées sous cette licence.
 
-## ❓ Besoin d'aide ?
+## ❓ Besoin d'aide
 
 - 🎫 Ouvrez une [issue](https://github.com/teremuhamblin/DocsPROJECTS/issues/new/choose) avec le label `question`.
-- 🗺️ Consultez la [feuille de route](../ROADMAP.md) et la [structure du dépôt](../docs/STRUCTURE.md).
-- 🏛️ Lisez l'[architecture](../docs/ARCHITECTURE.md) pour comprendre l'organisation générale.
+- 🗺️ Consultez la [feuille de route](../ROADMAP.md) et la [structure du dépôt](../docs/structure.md).
+- 🏛️ Lisez l'[architecture](../docs/architecture.md) pour comprendre l'organisation générale.
 
 ---
 
 <p align="center">Merci de contribuer à rendre la documentation meilleure ! 🧡</p>
-<p align="center"><sub>📅 Dernière mise à jour : 2026-11-29 · ✍️ DocsPROJECTS · v1.0 Stable</sub></p>

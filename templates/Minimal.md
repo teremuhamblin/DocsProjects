@@ -1,40 +1,34 @@
-# Titre du projet
+# Nom du projet
 
-## Table des matières
-+ [À propos](#about)
-+ [Premiers pas](#getting_started)
-+ [Utilisation](#usage)
-+ [Contribuer](../CONTRIBUTING.md)
+> Une phrase qui explique ce que fait le projet et à qui il s'adresse.
 
-## À propos <a name = "about"></a>
-Rédigez 1 à 2 paragraphes décrivant l'objectif de votre projet.
+## Pourquoi l'utiliser ?
 
-### Premiers pas <a name = "getting_started"></a>
-Ces instructions vous permettront d'obtenir une copie du projet opérationnelle sur votre machine locale, à des fins de développement et de test. Consultez [déploiement](#deployment) pour savoir comment déployer le projet sur un système en production.
+[Décrivez le besoin auquel répond le projet et son principal avantage.]
 
-## Prérequis
-Ce dont vous avez besoin pour installer le logiciel et comment l'installer.
+## Démarrage rapide
 
-> DONNER DES EXEMPLES :
-```text
+### Prérequis
+
+- [Outil ou version nécessaire]
+
 ### Installation
-- Une série d'exemples étape par étape qui vous expliquent comment lancer un environnement de développement.
-   - Indiquez ce que sera l'étape.
+
+```bash
+[Commande d'installation vérifiée]
 ```
 
-> DONNER L'EXEMPLE :
-```text
-**ET REPETER **
+### Utilisation
+
+```bash
+[Exemple minimal vérifié]
 ```
 
-> JUSQU'À CE QUE SOIT TERMINÉ :
-```text
-- Terminez par un exemple de récupération de données à partir du système ou de son utilisation pour une petite démonstration.
-```
+## Documentation et assistance
 
-### Utilisation <a name = "usage"></a>
-- Ajoutez des notes sur la manière d'utiliser le système.
- 
+- Documentation : [lien]
+- Signaler un problème : [lien]
 
+## Licence
 
-
+[Nom et lien de la licence]

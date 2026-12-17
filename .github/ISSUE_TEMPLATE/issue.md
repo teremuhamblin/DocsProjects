@@ -1,39 +1,23 @@
-```text
-name: Issue DocsPROJECTS
-about: Signaler une erreur, proposer une amélioration ou prendre en charge une tâche de documentation
-title: "[Docs] "
+---
+name: Proposition ou question
+about: Proposer une amélioration ou demander une clarification sur la documentation
+title: ""
 labels: documentation
-assignees: teremuhamblin
-```
-
-<p align="center">
-  <b>Le Recueil de Documentation</b> – DocsPROJECTS <code>v1.0 Stable</code>
-</p>
-
+assignees: ""
 ---
 
-## 🏷️ Type d'issue
-Cochez une seule case.
+## Besoin
 
-- [ ] 🐛 Erreur (faute, lien cassé, traduction incorrecte)
-- [ ] 💡 Amélioration d'un modèle existant
-- [ ] 📄 Nouveau modèle (README, Pull Request, Issues, Contribuer, etc.)
-- [ ] 📚 Ajout d'une source ou d'une ressource de rédaction technique
-- [ ] ❓ Question
+Décrivez le problème rencontré ou l'amélioration souhaitée.
 
-## 📍 Section concernée
-- [ ] Pourquoi documenter votre projet
-- [ ] Bonnes pratiques
-- [ ] Modèles
-- [ ] L'art de la rédaction technique
-- [ ] Programmes de rédaction technique
-- [ ] Excellentes sources
-- [ ] Obtenir des retours
-- [ ] Remerciements
-- [ ] Autre : …
+## Fichier ou section concernée
 
-## 🧐 Description
-Décrivez clairement le problème ou la proposition, en quelques phrases.
+Indiquez le chemin du fichier, le titre de la section ou l'URL concernée.
 
-## 🔎 Situation actuelle
-Indiquez le fichier, la ligne ou le lien concerné.
+## Résultat attendu
+
+Expliquez ce qui rendrait la documentation plus claire ou plus utile.
+
+## Contexte complémentaire
+
+Ajoutez uniquement les exemples, liens ou captures utiles à la compréhension.

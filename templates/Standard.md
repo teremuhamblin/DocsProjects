@@ -1,85 +1,60 @@
-<p align="center">
-  <a href="" rel="noopener">
- <img width=200px height=200px src="https://i.imgur.com/6wj0hh6.jpg" alt="Logo du projet"></a>
-</p>
+# Nom du projet
 
-<h3 align="center">Titre du projet</h3>
+> [En une ou deux phrases : ce que fait le projet, pour qui, et pourquoi il est utile.]
 
-<div align="center">
+## Fonctionnalités
 
-  [![Status](https://img.shields.io/badge/status-active-success.svg)]() 
-  [![GitHub Issues](https://img.shields.io/github/issues/kylelobo/The-Documentation-Compendium.svg)](https://github.com/kylelobo/The-Documentation-Compendium/issues)
-  [![GitHub Pull Requests](https://img.shields.io/github/issues-pr/kylelobo/The-Documentation-Compendium.svg)](https://github.com/kylelobo/The-Documentation-Compendium/pulls)
-  [![License](https://img.shields.io/badge/license-MIT-blue.svg)](/LICENSE)
+- [Fonctionnalité vérifiable]
+- [Fonctionnalité vérifiable]
 
-</div>
+## Prérequis
 
----
+- [Dépendance et version prise en charge]
+- [Compte, matériel ou service requis, le cas échéant]
 
-<p align="center"> Quelques lignes décrivant votre projet.
-    <br> 
-</p>
+## Installation
 
-## 📝 Table des matières
-- [À propos](#about)
-- [Pour commencer](#getting_started)
-- [Déploiement](#deployment)
-- [Utilisation](#usage)
-- [Technologies utilisées](#built_using)
-- [TODO](../TODO.md)
-- [Contribuer](../CONTRIBUTING.md)
-- [Auteurs](#authors)
-- [Remerciements](#acknowledgement)
+```bash
+[Commande d'installation vérifiée]
+```
 
-## 🧐 À propos <a name = "about"></a>
-Rédigez un ou deux paragraphes décrivant l'objectif de votre projet.
+## Démarrage rapide
 
-## 🏁 Pour commencer <a name = "getting_started"></a>
-Ces instructions vous permettront d'obtenir une copie du projet en état de fonctionnement sur votre machine locale, à des fins de développement et de test. Consultez la section [déploiement](#deployment) pour savoir comment déployer le projet sur un système en production.
+```bash
+[Exemple de configuration ou première commande]
+```
 
-### Prérequis
-> Les éléments dont vous avez besoin pour installer le logiciel et comment les installer.
+Décrivez le résultat attendu et indiquez où trouver la documentation complète.
 
-## Donner des exemples
-### Installation
-1. Une série d'exemples étape par étape qui vous indiquent comment mettre en place un environnement de développement.
-2. Décrivez ce que fera l'étape
+## Configuration
 
-### Donner l'exemple
-> Et recommencez
+| Paramètre | Obligatoire | Description |
+| --- | --- | --- |
+| `[NOM]` | Oui / Non | [Valeur attendue ; ne jamais y mettre un secret réel.] |
 
-### Jusqu'à la fin
-- Terminez par un exemple d'extraction de données du système ou d'utilisation pour une petite démonstration.
+Expliquez comment fournir les secrets par un gestionnaire adapté ou des variables d'environnement, sans les inclure dans le dépôt.
 
-## 🔧 Exécution des tests <a name = "tests"></a>
-- Expliquez comment lancer les tests automatisés pour ce système.
+## Utilisation
 
-### Tests de bout en bout
-- Expliquez ce que ces tests vérifient et pourquoi.
-> Donner un exemple
+Ajoutez les scénarios courants, les exemples utiles et les limites connues.
 
-### Tests de style de code
-Expliquez ce que ces tests vérifient et pourquoi.
-- Donner un exemple
+## Tests
 
-## 🎈 Utilisation <a name="usage"></a>
-Ajoutez des notes sur la façon d'utiliser le système.
+```bash
+[Commande de test vérifiée]
+```
 
-## 🚀 Déploiement <a name = "deployment"></a>
-Ajoutez des notes supplémentaires sur la façon de déployer ce projet sur un système en production.
+Décrivez brièvement ce que les tests couvrent.
 
-## ⛏️ Technologies utilisées <a name = "built_using"></a>
-- [MongoDB](https://www.mongodb.com/) - Base de données
-- [Express](https://expressjs.com/) - Framework serveur
-- [VueJs](https://vuejs.org/) - Framework web
-- [NodeJs](https://nodejs.org/en/) - Environnement serveur
+## Déploiement
 
-## ✍️ Auteurs <a name = "authors"></a>
-- [@TheMadDoG.tmdg](https://github.com/teremuhamblin) - Idée et travail initial
+[Procédure de déploiement vérifiée, ou supprimer cette section si le projet ne se déploie pas.]
 
-Consultez également la liste des [contributeurs](https://github.com/teremuhamblin/DocsPROJECTS/contributors) qui ont participé à ce projet.
+## Contribution et assistance
 
-## 🎉 Remerciements <a name = "acknowledgement"></a>
-- Un grand merci à toute personne dont le code a été utilisé
-- Inspiration
-- Références
+- Guide de contribution : [lien]
+- Questions et problèmes : [lien]
+
+## Licence
+
+[Nom et lien de la licence]

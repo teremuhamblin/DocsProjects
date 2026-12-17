@@ -1,38 +1,24 @@
 ---
-name: Rapport de bug
-about: Créer un rapport pour nous aider à nous améliorer
-title: ''
-labels: ''
-assignees: ''
+name: Erreur dans la documentation
+about: Signaler une erreur, un lien cassé ou une instruction périmée
+title: "[Documentation] "
+labels: documentation
+assignees: ""
 
 ---
 
-**Décrire le bug**
-Une description claire et concise du bug.
+## Description
 
-**Pour reproduire**
-Étapes pour reproduire le comportement :
-1. Aller sur '...'
-2. Cliquer sur '....'
-3. Faire défiler jusqu'à '....'
-4. Constater l'erreur
+Décrivez l'erreur ou l'information qui semble périmée.
 
-**Comportement attendu**
-Une description claire et concise de ce que vous attendiez.
+## Emplacement
 
-**Captures d'écran**
-Si possible, ajoutez des captures d'écran pour illustrer votre problème.
+Indiquez le fichier, le titre de la section ou l'URL concernée.
 
-**Ordinateur (merci de compléter les informations suivantes) :**
- - Système d'exploitation : [ex. iOS]
- - Navigateur : [ex. Chrome, Safari]
- - Version : [ex. 22]
+## Résultat attendu
 
-**Smartphone (merci de compléter les informations suivantes) :**
- - Appareil : [ex. iPhone 6]
- - Système d'exploitation : [ex. iOS 8.1]
- - Navigateur : [ex. navigateur par défaut, Safari]
- - Version : [ex. 22]
+Expliquez quelle information devrait apparaître à la place.
 
-**Contexte supplémentaire**
-Ajoutez ici toute autre information utile sur le problème.
+## Contexte utile
+
+Ajoutez un lien ou une capture uniquement si cela aide à reproduire ou comprendre le problème.

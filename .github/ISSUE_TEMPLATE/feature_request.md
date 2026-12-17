@@ -1,20 +1,20 @@
 ---
-name: Demande de fonctionnalité
-about: Proposer une idée pour ce projet
-title: ''
-labels: ''
-assignees: ''
+name: Proposition d'amélioration
+about: Proposer un nouveau modèle ou une amélioration de la documentation
+title: "[Amélioration] "
+labels: enhancement
+assignees: ""
 
 ---
 
-**Votre demande est-elle liée à un problème ? Décrivez-le.**
-Une description claire et concise du problème. Ex. : Je suis toujours frustré(e) quand [...]
+## Besoin
 
-**Décrivez la solution que vous souhaiteriez**
-Une description claire et concise de ce que vous voulez qu'il se passe.
+Quel besoin de documentation ou quel problème cette proposition adresse-t-elle ?
 
-**Décrivez les alternatives envisagées**
-Une description claire et concise des solutions ou fonctionnalités alternatives que vous avez envisagées.
+## Proposition
 
-**Contexte supplémentaire**
-Ajoutez ici tout autre contexte ou capture d'écran concernant la demande de fonctionnalité.
+Décrivez le changement souhaité et les personnes auxquelles il serait utile.
+
+## Alternatives et contexte
+
+Mentionnez les solutions alternatives envisagées, les fichiers concernés ou les références utiles.

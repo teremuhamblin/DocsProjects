@@ -14,9 +14,11 @@ jobs:
       - uses: actions/checkout@v7
       - name: Vérifier les fichiers essentiels
         run: |
-          for f in README.md CHANGELOG.md LICENSE \
+          for f in README.md CHANGELOG.md LICENSE ROADMAP.md \
                    .github/CONTRIBUTING.md .github/CODE_OF_CONDUCT.md \
-                   docs/STRUCTURE.md docs/ARCHITECTURE.md; do
+                   .github/SECURITY.md docs/structure.md docs/architecture.md \
+                   docs/CODEBASE_STRUCTURE.md docs/CODING_GUIDELINES.md \
+                   templates/README.md; do
             test -f "$f" || { echo "::error::Fichier manquant : $f"; exit 1; }
           done
   links:
