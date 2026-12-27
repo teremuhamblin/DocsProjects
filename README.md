@@ -9,8 +9,10 @@ Des modèles et des repères pratiques pour créer une documentation claire, uti
 
 ---
 
-[![Dernière version](https://img.shields.io/github/v/release/teremuhamblin/DocsProjects?include_prereleases)](https://github.com/teremuhamblin/DocsProjects/releases)
-[![Licence GPL-3.0](https://img.shields.io/github/license/teremuhamblin/DocsProjects)](LICENSE)
+[![Dernière version](https://img.shields.io/github/v/release/teremuhamblin/DocsProjects?include_prereleases&label=version)](https://github.com/teremuhamblin/DocsProjects/releases)
+[![Licence : GPL-3.0](https://img.shields.io/github/license/teremuhamblin/DocsProjects)](https://github.com/teremuhamblin/DocsProjects/blob/main/LICENSE)
+
+---
 
 DocsProjects s'adresse aux personnes qui publient un projet, maintiennent un dépôt ou souhaitent contribuer à une documentation existante. Le contenu est principalement en français et s'applique à des projets de tailles et de technologies variées.
 
