@@ -1,15 +1,16 @@
-[![CI](https://github.com/teremuhamblin/DocsProjects/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/teremuhamblin/DocsProjects/actions/workflows/ci.yml)
-[![Release](https://github.com/teremuhamblin/DocsProjects/actions/workflows/release.yml/badge.svg)](https://github.com/teremuhamblin/DocsProjects/actions/workflows/release.yml)
-
+###### README.md >> markdown 
 <div align="center">
 
 # 📚 DocsProjects
 
+[![CI](https://github.com/teremuhamblin/DocsProjects/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/teremuhamblin/DocsProjects/actions/workflows/ci.yml)
+[![Release](https://github.com/teremuhamblin/DocsProjects/actions/workflows/release.yml/badge.svg)](https://github.com/teremuhamblin/DocsProjects/actions/workflows/release.yml)
+
 ### Le recueil de documentation
 
 [![Version](https://img.shields.io/badge/version-1.1.0-2563EB?style=for-the-badge)](https://github.com/teremuhamblin/DocsProjects/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/DocsProjects/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/teremuhamblin/DocsProjects/actions/workflows/ci.yml)
-[![Licence](https://img.shields.io/badge/licence-GPL--3.0-green?style=for-the-badge)](LICENSE)
+
+[![Licence](https://img.shields.io/badge/licence-GPL--3.0-0d1117?style=for-the-badge)](LICENSE)
 [![Langue](https://img.shields.io/badge/langue-Fran%C3%A7ais-0d1117?style=for-the-badge)](#)
 
 </div>
