@@ -1,4 +1,5 @@
 # Journal des modifications
+
 Toutes les modifications notables apportées à ce projet seront documentées dans ce fichier.
 
 Le format est basé sur [Keep a Changelog](http://keepachangelog.com/)
@@ -13,10 +14,12 @@ Version stable promue depuis la v1.1.0-rc.1 après validation.
 ### Ajouté
 
 ### Modifié
+
 - Refonte de la page d'accueil et harmonisation des guides, modèles et métadonnées du dépôt.
 - Alignement des mentions de licence sur le fichier `LICENSE` (GPL-3.0).
 
 ### Corrigé
+
 - Dates de publication et liens internes incohérents dans la documentation.
 
 ## [1.1.0-rc.1] - 2026-11-29

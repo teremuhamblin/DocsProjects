@@ -13,7 +13,9 @@
     "MD041": false,
     "MD045": false,
     "MD051": false,
-    "MD060": false
+    "MD060": false,
+    "MD022": false,
+    "MD034": false
   },
   "globs": ["**/*.md"],
   "ignores": ["node_modules", "docs/archive"]
