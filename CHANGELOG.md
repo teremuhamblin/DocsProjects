@@ -4,9 +4,11 @@ Toutes les modifications notables apportées à ce projet seront documentées da
 Le format est basé sur [Keep a Changelog](http://keepachangelog.com/)
 et ce projet adhère au [Versionnage sémantique](http://semver.org/).
 
-## [Non publié] - aaaa-mm-jj
+## [Non publié]
 
-Les modifications à venir après la v1.1.0-rc.1 sont notées ici avant leur publication.
+## [1.1.0] - 2026-12-29
+
+Version stable promue depuis la v1.1.0-rc.1 après validation.
 
 ### Ajouté
 
@@ -61,6 +63,7 @@ Première version stable et globale du Recueil de Documentation.
 
 ### Corrigé
 
-[Non publié]: https://github.com/teremuhamblin/DocsProjects/compare/v1.1.0-rc.1...HEAD
+[Non publié]: https://github.com/teremuhamblin/DocsProjects/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/teremuhamblin/DocsProjects/compare/v1.1.0-rc.1...v1.1.0
 [1.1.0-rc.1]: https://github.com/teremuhamblin/DocsProjects/compare/v1.0...v1.1.0-rc.1
 [1.0]: https://github.com/teremuhamblin/DocsProjects/releases/tag/v1.0
