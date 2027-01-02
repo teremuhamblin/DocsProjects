@@ -61,3 +61,10 @@ Les vérifications automatisées contrôlent notamment les liens et la qualité 
 ## Licence
 
 Le contenu de ce dépôt est distribué sous licence [GNU General Public License v3.0](LICENSE). Consultez le texte de la licence pour connaître les droits et obligations applicables.
+
+## 🧪 Exemples vérifiables
+
+- Toute commande citée dans un modèle doit avoir été exécutée telle quelle, depuis un clone propre, avant publication.
+- Indiquer les prérequis et versions à côté de l'exemple, pas seulement dans une page séparée.
+- Préférer des liens relatifs vers les fichiers du dépôt : ils survivent aux renommages de branche et sont contrôlés par le vérificateur de liens.
+- Lorsqu'un exemple produit une sortie, montrer la sortie attendue pour que le lecteur puisse confirmer qu'il obtient le même résultat.
